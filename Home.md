@@ -14,6 +14,10 @@ The tentative schedule for now is:
 - Room for lecture
 - Room for practicals
 
+# Before the course
+
+Please read the page about the [pre-requisites before the practicals](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/Pre-requisites-for-the-practicals)!
+
 # Speakers/teachers
 
 For the introductory lectures to Open Science, people from the JyU library are interested in participating.
