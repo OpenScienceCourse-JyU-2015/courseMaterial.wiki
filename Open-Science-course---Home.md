@@ -1,4 +1,4 @@
-# Welcome to the courseMaterial wiki!
+# Welcome to the Open Science course wiki!
 
 This is a test for setting up a course wiki using the GitHub wiki pages.
 
