@@ -24,3 +24,6 @@ For the introductory lectures to Open Science, people from the JyU library are i
 
 For the practical workshop, Eric Le Tortorec and Matthieu Bruneaux will be the teachers.
 
+# Resources
+
+https://wiki.helsinki.fi/display/oscourse2015/Introduction+to+open+science+2015
