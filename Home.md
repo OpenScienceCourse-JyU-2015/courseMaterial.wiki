@@ -24,9 +24,10 @@ commitment to openness.")
 introductory lectures might take place in the main seminar hall in Ambiotica so
 that everyone interested in the University can attend to it)
 
-The primary audience are the Ph.D students from the BioInt doctoral school. If
-there are seats left, the course is also open to Ph.D students from other
-doctoral schools and to researchers and Master students.
+The primary audience are the Ph.D students from the Doctoral Programme in
+Biological and Environmental Science. If there are seats left, the course is
+also open to Ph.D students from other doctoral programmes and to researchers
+and Master students.
 
 ### Learning outcomes
 
