@@ -47,16 +47,16 @@ practicals and fulfill the assignments on time.
 
 ## Schedule
 
-(The schedule is only tentative for now)
+(The schedule is only tentative for now, but rooms are already booked)
 
-- Nov, 14th (Mon) **Ambiotica, main seminar hall**: Introduction to Open
+- Nov, 14th (Mon) **Ambiotica, YAB310**: Introduction to Open
   Science (*lectures* - one day)
-- Nov, 15th (Tue) to 17th (Thu) **Mattilanniemi, computer room**: Software
+- Nov, 15th (Tue) to 17th (Thu) **Mattilanniemi, MaD205**: Software
   carpentry bootcamp (*practicals*, three days) - Thu should be without course
   during the weekly seminar time.
-- Nov, 21st (Mon) **Ambiotica, two lecture rooms simultaneously**: Open Science
+- Nov, 21st (Mon) **Ambiotica, YAB305 and YAB310**: Open Science
   workshops (*discussions and practicals* - one day)
-- Nov, 22nd (Tue) **Ambiotica, one lecture room**: Wrapping-up (one day)
+- Nov, 22nd (Tue) **Ambiotica, YAB310**: Wrapping-up (one day)
 
 ### Workshop details
 
@@ -87,10 +87,6 @@ the Mattilanniemi computer rooms.
 For the introductory lectures to Open Science, people from the JyU library are
 interested in participating. Possibility to invite one or two speakers from
 Helsinki or from other Finnish institutions.
-
-(*Note*: Eric, do you remember the name of the man with whom we were chatting
-with Joona after the Open Science panel in Turku? I think he mentioned he might
-be interested in participating in any Open Science-related event).
 
 For the practical workshop, Eric Le Tortorec and Matthieu Bruneaux will be the
 teachers. Maybe Mikko Mönkkönen would like to speak also? What about people
