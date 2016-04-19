@@ -51,9 +51,12 @@ practicals and fulfill the assignments on time.
 
 - Nov, 14th (Mon) **Ambiotica, YAB310**: Introduction to Open
   Science (*lectures* - one day)
-- Nov, 15th (Tue) to 17th (Thu) **Mattilanniemi, MaD205**: Software
-  carpentry bootcamp (*practicals*, three days) - Thu should be without course
-  during the weekly seminar time.
+- Nov, 15th (Tue) to 17th (Thu) **Mattilanniemi, MaD205**: Bootcamp about good
+  practices in software and data management (*practicals*, three days - Thu
+  should be without course during the weekly seminar time). The practicals are
+  heavily inspired by the materials of the
+  [Software Carpentry Foundation](http://software-carpentry.org/) and
+  [Data Carpentry](http://www.datacarpentry.org/).
 - Nov, 21st (Mon) **Ambiotica, YAB305 and YAB310**: Open Science
   workshops (*discussions and practicals* - one day)
 - Nov, 22nd (Tue) **Ambiotica, YAB310**: Wrapping-up (one day)
@@ -71,8 +74,8 @@ The lectures and discussions (workshops) will take place in Ambiotica
 (possibility to make the introductory lectures in the main seminar hall so that
 everyone can attend to it, not only the course students?).
 
-The practicals for the Software Carpentry bootcamp will take place in one of
-the Mattilanniemi computer rooms.
+The practicals for the practical bootcamp will take place in one of the
+Mattilanniemi computer rooms.
 
 # Practical details
 
