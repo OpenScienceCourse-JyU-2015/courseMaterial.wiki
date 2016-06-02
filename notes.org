@@ -26,3 +26,15 @@ Mattilanniemi).
 
 5) Budget. I can do this after we have all this information.
 
+* Topics
+
+- Licenses: cf talk of Pycon 2016 about licenses
+  (https://www.youtube.com/watch?v=H_X9TK_VJak). Also:
+  + https://www.youtube.com/watch?v=pKYumZ_BkbM
+  + https://www.youtube.com/watch?v=SUt3wT43AeM
+  + https://www.youtube.com/watch?v=Qthor07loHM
+- Citable code: github and zenodo. How persistent is this approach?
+  + https://guides.github.com/activities/citable-code/
+  + https://zenodo.org/record/18003#.V0__dLPPRhE
+- dryad and other repos
+- orcid (other equivalent things?)
