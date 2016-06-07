@@ -1,8 +1,8 @@
 # Welcome to the "Introduction to Open Science" course wiki!
 
-## Description
+# Description
 
-### Aim of the course
+## Aim of the course
 
 This course aims at exposing students and young researchers to the ideas and
 practices of reproducible and open science. The idea is to make more concrete
@@ -18,7 +18,7 @@ the course, such as data management planning and data and publication copyright
 issues, are prerequisites for openness, but also useful skills without any
 commitment to openness.")
 
-### Target audience
+## Target audience
 
 (20 seats available for the full course including the practicals, but
 introductory lectures might take place in the main seminar hall in Ambiotica so
@@ -29,7 +29,7 @@ Biological and Environmental Science. If there are seats left, the course is
 also open to Ph.D students from other doctoral programmes and to researchers
 and Master students.
 
-### Learning outcomes
+## Learning outcomes
 
 At the end of the course, one will know:
 - what are the precise, key concepts of Open Science
@@ -40,12 +40,12 @@ At the end of the course, one will know:
 - who are the Finnish actors of Open Science and which structures already exist
   in Finland
 
-### Credits
+## Credits
 
 Pass/fail course. Pass is granted if a person attend to all the lectures and
 practicals and fulfill the assignments on time.
 
-## Schedule
+# Schedule
 
 (The schedule is only tentative for now, but rooms are already booked)
 
@@ -61,14 +61,14 @@ practicals and fulfill the assignments on time.
   workshops (*discussions and practicals* - one day)
 - Nov, 22nd (Tue) **Ambiotica, YAB310**: Wrapping-up (one day)
 
-### Workshop details
+## Workshop details
 
 - Data repositories
 - Orcid
 - Licenses
 - Finnish institutions for Open Science
 
-### Location
+## Location
 
 The lectures and discussions (workshops) will take place in Ambiotica
 (possibility to make the introductory lectures in the main seminar hall so that
