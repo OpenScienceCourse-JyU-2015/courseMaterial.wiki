@@ -10,6 +10,7 @@ daily data management and analysis workflow, and will show how some basic good
 practices can facilitate the implementation of openness.
 
 The course will have three main parts:
+
 1. introductory lectures
 2. bootcamp about software and data management
 3. Open Science workshops
