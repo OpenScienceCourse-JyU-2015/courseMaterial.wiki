@@ -9,7 +9,7 @@
   + [Description](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#description)
   + [Schedule](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#schedule)
   + [Practical details](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#practical-details)
-  + [Speakers/teachers](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#speakers-teachers)
+  + [Speakers/teachers](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#speakersteachers)
   + [Resources](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#resources)
 2. [Pre-requisites for practicals](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/pre-requisites-for-the-practicals.md)
 3. [Notes](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/notes.org)
