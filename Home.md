@@ -11,21 +11,21 @@ practices can facilitate the implementation of openness.
 
 ## General description of the course
 
-+ [Aims of the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/aims-of-the-course)
-+ [Audience and credits](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/audience-and-credits)
-+ [Schedule](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/schedule)
-+ [Speakers and teachers](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/speakers-teachers)
-+ [Before the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/before-the-course)
-
-## Course structure
-
 The course will have three main parts:
 
 + Introductory lectures
 + Bootcamp about software and data management
 + Open Science workshops
 
-# Contents
+For more details:
+
++ [Aims of the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/aims-of-the-course)
++ [Audience and credits](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/audience-and-credits)
++ [Schedule](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/schedule)
++ [Speakers and teachers](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/speakers-teachers)
++ [Before the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/before-the-course)
+
+# Table of contents
 
 - *Introductory lectures*
 
