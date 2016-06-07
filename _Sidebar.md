@@ -6,5 +6,6 @@
 [//]: # (http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/)
 
 1. [Home](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki)
-+ [Description](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#description)
-+ [Practical details](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#practical-details)
+  + [Description](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#description)
+  + [Practical details](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki#practical-details)
+2. [Notes](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/notes.org)
