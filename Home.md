@@ -1,105 +1,41 @@
-# Welcome to the "Introduction to Open Science" course wiki!
-
-# Description
-
-## Aim of the course
+**Welcome to the "Introduction to Open Science" course wiki!**
 
 This course aims at exposing students and young researchers to the ideas and
-practices of reproducible and open science. The idea is to make more concrete
-the concepts of open science which are being put forward more and more in the
-scientific community using precise examples, and helping researchers to improve
-their everyday efficiency by implementing some key methods for reproducible
-research.
+practices of reproducible and open science. It will take place at the
+**University of Jyväskylä (Finland)** on **November 14th-22nd**.
 
-(I like this paragraph from the Helsinki course a lot: "The course provides
-tangible examples on how particular aspects of open science relate to and
-facilitate the every-day work of researchers. Many of the topics discussed in
-the course, such as data management planning and data and publication copyright
-issues, are prerequisites for openness, but also useful skills without any
-commitment to openness.")
+The course will present the **key concepts** of Open Science and will also have
+a **strong practical component** emphasizing how to improve a researcher's
+daily data management and analysis workflow, and will show how some basic good
+practices can facilitate the implementation of openness.
 
-## Target audience
+The course will have three main parts:
+1. introductory lectures
+2. bootcamp about software and data management
+3. Open Science workshops
 
-(20 seats available for the full course including the practicals, but
-introductory lectures might take place in the main seminar hall in Ambiotica so
-that everyone interested in the University can attend to it)
+# Contents
 
-The primary audience are the Ph.D students from the Doctoral Programme in
-Biological and Environmental Science. If there are seats left, the course is
-also open to Ph.D students from other doctoral programmes and to researchers
-and Master students.
+1. *General description of the course*
+   + [Aims of the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/aims-of-the-course)
+   + [Audience and credits](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/audience-and-credits)
+   + [Schedule](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/schedule)
+   + [Speakers and teachers](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/speakers-teachers)
+   + [Before the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/before-the-course)
 
-## Learning outcomes
+2. *Introductory lectures*
 
-At the end of the course, one will know:
-- what are the precise, key concepts of Open Science
-- how to share his publications using open access
-- how to share his data on public repositories
-- what are the key concepts of Reproducible Science
-- how to collaborate, manage data and share code for data analysis efficiently
-- who are the Finnish actors of Open Science and which structures already exist
-  in Finland
+3. *Bootcamp (software and data management)*
 
-## Credits
+4. *Open Science workshops*
+   + Data repositories
+   + Orcid
+   + Licenses
+   + Finnish institutions for Open Science
 
-Pass/fail course. Pass is granted if a person attend to all the lectures and
-practicals and fulfill the assignments on time.
-
-# Schedule
-
-(The schedule is only tentative for now, but rooms are already booked)
-
-- Nov, 14th (Mon) **Ambiotica, YAB310**: Introduction to Open
-  Science (*lectures* - one day)
-- Nov, 15th (Tue) to 17th (Thu) **Mattilanniemi, MaD205**: Bootcamp about good
-  practices in software and data management (*practicals*, three days - Thu
-  should be without course during the weekly seminar time). The practicals are
-  heavily inspired by the materials of the
-  [Software Carpentry Foundation](http://software-carpentry.org/) and
-  [Data Carpentry](http://www.datacarpentry.org/).
-- Nov, 21st (Mon) **Ambiotica, YAB305 and YAB310**: Open Science
-  workshops (*discussions and practicals* - one day)
-- Nov, 22nd (Tue) **Ambiotica, YAB310**: Wrapping-up (one day)
-
-## Workshop details
-
-- Data repositories
-- Orcid
-- Licenses
-- Finnish institutions for Open Science
-
-## Location
-
-The lectures and discussions (workshops) will take place in Ambiotica
-(possibility to make the introductory lectures in the main seminar hall so that
-everyone can attend to it, not only the course students?).
-
-The practicals for the practical bootcamp will take place in one of the
-Mattilanniemi computer rooms.
-
-# Practical details
-
-## Before the course
-
-- Material about Open Science to read (a few papers, cf. Helsinki course)
-- Please read the page about the
-  [pre-requisites before the practicals](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/Pre-requisites-for-the-practicals)!
-
-# Speakers/teachers
-
-For the introductory lectures to Open Science, people from the JyU library are
-interested in participating. Possibility to invite one or two speakers from
-Helsinki or from other Finnish institutions.
-
-For the practical workshop, Eric Le Tortorec and Matthieu Bruneaux will be the
-teachers. Maybe Mikko Mönkkönen would like to speak also? What about people
-from Peerage of Science (can it fit into Open Science in general or is it too
-precise an example to have a full talk about it?)
-
-# Resources
-
-- [Course about Open Science at the University of Helsink (2015)](https://wiki.helsinki.fi/display/oscourse2015/Introduction+to+open+science+2015)
-- [Corresponding workshop about Open science, Helsinki (2015)](https://wiki.helsinki.fi/display/OAviikko/Open+Science+Workshop+20.10.2015)
-- [A Quick Introduction to Version Control with Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
-- [Best Practices for Scientific Computing](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745)
-- [Nine simple ways to make it easier to (re)use your data](http://library.queensu.ca/ojs/index.php/IEE/article/view/4608)
+5. *Resources*
+   - [Course about Open Science at the University of Helsink (2015)](https://wiki.helsinki.fi/display/oscourse2015/Introduction+to+open+science+2015)
+   - [Corresponding workshop about Open science, Helsinki (2015)](https://wiki.helsinki.fi/display/OAviikko/Open+Science+Workshop+20.10.2015)
+   - [A Quick Introduction to Version Control with Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
+   - [Best Practices for Scientific Computing](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745)
+   - [Nine simple ways to make it easier to (re)use your data](http://library.queensu.ca/ojs/index.php/IEE/article/view/4608)
