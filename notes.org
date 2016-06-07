@@ -38,3 +38,4 @@ Mattilanniemi).
   + https://zenodo.org/record/18003#.V0__dLPPRhE
 - dryad and other repos
 - orcid (other equivalent things?)
+- numfocus (Lorena Barba)
