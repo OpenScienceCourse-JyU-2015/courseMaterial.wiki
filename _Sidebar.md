@@ -6,12 +6,14 @@
 [//]: # (http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/)
 
 - [Home](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki)
-   + [[Aims of the course|aims-of-the-course]]
-   + [[Audience and credits|audience-and-credits]]
-   + [[Schedule|schedule]]
-   + [[Speakers and teachers|speakers-teachers]]
-   + [[Before the course|before-the-course]]
-- **Introductory lectures**
-- **Bootcamp**
-- [[Open Science workshops|workshops]]
+- *Course plan*
+  + [[Introductory lectures|introductory-lectures]]
+  + [[Bootcamp|bootcamp]]
+  + [[Open Science workshops|open-science-workshops]]
+- *Practical details*
+  + [[Aims of the course|aims-of-the-course]]
+  + [[Audience and credits|audience-and-credits]]
+  + [[Schedule|schedule]]
+  + [[Speakers and teachers|speakers-teachers]]
+  + [[Before the course|before-the-course]]
 - [[Resources|resources]]
