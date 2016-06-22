@@ -13,19 +13,28 @@ this topic!)
 
 ## Orcid
 
+**(in charge: Marja?)**
+
 - Used for research and evaluation too
 
 ## Open Access for papers, data and software
 
+**(in charge: ?)**
+
 - Making citable data and software
+- Licenses
 
 ## Data management plan: how to make it and where to archive the data
+
+**(in charge: ?)**
 
 - [Tuuli](https://www.dmptuuli.fi/)
 - How to choose an appropriate data repository
 - Should this workshop be proposed at two different times?
 
 ## Preparing the data for archiving
+
+**(in charge: ?)**
 
 - Description/metadata
 - Data source, format
@@ -35,6 +44,8 @@ this topic!)
 
 ## Self-archiving papers: where and why
 
+**(in charge: Matti?)**
+
 - In Finland: [Tuhat](https://tuhat.halvi.helsinki.fi/portal/)
 - Worldwide: [arXiv](https://arxiv.org/), [bioRxiv](http://biorxiv.org/)
 - Also: [Research Gate](https://www.researchgate.net/)
@@ -42,6 +53,8 @@ this topic!)
 - Examples and cases
 
 ## Licenses
+
+**(in charge: ?)**
 
 - A bit already in the intro?
 - Licenses in open access publishing, for open data
@@ -52,10 +65,14 @@ this topic!)
 
 ## National services in Finland
 
+**(in charge: ?)**
+
 - [avointiede.fi](http://avointiede.fi/) (in English: [openscience.fi](http://openscience.fi/))
 - CSC
 - IDA
 
 ## IT storage at JYU
+
+**(in charge: ?)**
 
 (ask Miika Lurminen about this?)
