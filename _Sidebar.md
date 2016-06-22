@@ -5,7 +5,7 @@
 [//]: # (http://stackoverflow.com/questions/9239588/toc-or-sidebar-in-github-wiki)
 [//]: # (http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/)
 
-- [Home](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki)
+- [[Home|Home]]
 - *Course plan*
   + [[Introductory lectures|introductory-lectures]]
   + [[Bootcamp|bootcamp]]

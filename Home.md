@@ -13,9 +13,10 @@ practices can facilitate the implementation of openness.
 
 The course will have three main parts:
 
-+ [[Introductory lectures|introductory-lectures]]
-+ [[Bootcamp|bootcamp]]
-+ [[Open Science workshops|open-science-workshops]]
++ [[Introductory lectures|introductory-lectures]] (1 day)
++ [[Bootcamp|bootcamp]] (3 days)
++ [[Open Science workshops|open-science-workshops]] (1.5 day)
++ Wrap-up and discussion (0.5 day)
 
 For more practical details:
 
