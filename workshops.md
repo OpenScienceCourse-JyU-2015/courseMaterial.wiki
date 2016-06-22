@@ -1,0 +1,61 @@
+# Open Science workshops
+
+(Number of workshops: 8?)
+
+This is a list of proposed workshop topics. For similar workshops and already
+available materials, see the
+[Open Science workshop page](https://wiki.helsinki.fi/display/OAviikko/Open+Science+Workshop+20.10.2015)
+from the University of Helsinki.
+
+(Note: for now the person in charge is just a proposition - please update
+according to your wishes!)
+
+## Licenses (in charge: ?)
+
+- A bit already in the intro?
+- Licenses in open access publishing, for open data
+- Also: what is the view of publishers/funders about this?
+- Cf. also [Romeo](http://www.sherpa.ac.uk/romeo/index.php) and
+  [Juliet](http://www.sherpa.ac.uk/juliet/index.php) services for requirements
+  by publishers and funders
+
+## Orcid (in charge: ?)
+
+- Used for research and evaluation too
+
+## Data management plan: how to make it and where to archive the data (in charge: ?)
+
+- [Tuuli](https://www.dmptuuli.fi/)
+- How to choose an appropriate data repository
+- Should this workshop be proposed at two different times?
+
+## Preparing the data for archiving (in charge: Matti?)
+
+- Description/metadata
+- Data source, format
+- Tidy data (maybe this can be also presented during the bootcamp part)
+- A word about ethics? (e.g. data from medical studies/experiments with human
+  participants)
+
+## Self-archiving papers: where and why (in charge: ?)
+
+- In Finland: [Tuhat](https://tuhat.halvi.helsinki.fi/portal/)
+- Worldwide: [arXiv](https://arxiv.org/), [bioRxiv](http://biorxiv.org/)
+- Also: [Research Gate](https://www.researchgate.net/)
+- Ethical/legal parts
+- Examples and cases
+
+## Open Access for papers, data and software (in charge: ?)
+
+- Making citable data and software
+
+## National services in Finland (in charge: ?)
+
+- [avointiede.fi](http://avointiede.fi/) (in English: [openscience.fi](http://openscience.fi/))
+- CSC
+- IDA
+
+## IT storage at JYU
+
+(ask Miika Lurminen about this?)
+ 

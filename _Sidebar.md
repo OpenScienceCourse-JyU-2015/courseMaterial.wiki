@@ -13,7 +13,7 @@
    + [Before the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/before-the-course)
 - **Introductory lectures**
 - **Bootcamp**
-- **Open Science workshops**
+- [[Open Science workshops|workshops]]
    + Data repositories
    + Orcid
    + Licenses

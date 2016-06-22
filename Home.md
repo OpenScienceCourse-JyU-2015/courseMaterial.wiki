@@ -17,7 +17,7 @@ The course will have three main parts:
 + Bootcamp about software and data management
 + Open Science workshops
 
-For more details:
+For more practical details:
 
 + [Aims of the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/aims-of-the-course)
 + [Audience and credits](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/audience-and-credits)

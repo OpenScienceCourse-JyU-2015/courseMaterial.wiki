@@ -39,3 +39,15 @@ Mattilanniemi).
 - dryad and other repos
 - orcid (other equivalent things?)
 - numfocus (Lorena Barba)
+
+* Meeting with people from the Library (2016-06-17)
+
+List of people interested in participating:
+- Matthieu Bruneaux (matthieu.d.bruneaux@jyu.fi)
+- Eric Le Tortorec (eric.letortorec@jyu.fi)
+- Pekka Olsbo (pekka.olsbo@jyu.fi)
+- Matti Lassila (matti.j.lassila@jyu.fi)
+- Ari Häyrinen (ari.hayrinen@jyu.fi)
+- Hannu Markkanen (hannu.markkanen@jyu.fi)
+- Marja Kokko (marja.l.kokko@jyu.fi)
+- Irene Ylönen (irene.ylonen@jyu.fi)
