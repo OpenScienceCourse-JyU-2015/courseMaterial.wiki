@@ -6,16 +6,12 @@
 [//]: # (http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/)
 
 - [Home](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki)
-   + [Aims of the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/aims-of-the-course)
-   + [Audience and credits](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/audience-and-credits)
-   + [Schedule](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/schedule)
-   + [Speakers and teachers](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/speakers-teachers)
-   + [Before the course](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/before-the-course)
+   + [[Aims of the course|aims-of-the-course]]
+   + [[Audience and credits|audience-and-credits]]
+   + [[Schedule|schedule]]
+   + [[Speakers and teachers|speakers-teachers]]
+   + [[Before the course|before-the-course]]
 - **Introductory lectures**
 - **Bootcamp**
 - [[Open Science workshops|workshops]]
-   + Data repositories
-   + Orcid
-   + Licenses
-   + Finnish institutions for Open Science
-- [Resources](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki/resources)
+- [[Resources|resources]]
