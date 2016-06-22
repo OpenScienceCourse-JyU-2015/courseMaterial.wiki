@@ -1,5 +1,12 @@
 # Preparation progress
 
+## Next step
+
+- Working collaboratively on the wiki pages to complete the contents
+- Next meeting: planned for beginning of September 2016
+
+## List of people involved
+
 People who have expressed interest in organizing the course:
 - Biology department (U. Jyväskylä):
   + Mikko Mönkkönen (mikko.monkkonen@jyu.fi)
