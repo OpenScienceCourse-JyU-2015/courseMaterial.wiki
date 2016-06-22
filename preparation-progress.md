@@ -18,14 +18,14 @@ People who have expressed interest in organizing the course:
 ## People in charge for the different parts
 
 | Part                   | Topic                                     | People                           |
-|------------------------|-------------------------------------------|----------------------------------|
+| ---------------------- | ----------------------------------------- | -------------------------------- |
 | Introductory lectures  | Intro to Open Science                     | Mikko Mönkkönen                  |
 |                        | OS policies at JYU                        | ask Antti Auer?                  |
 |                        | Library services related to OS            | Pekka Olsbo                      |
-|------------------------|-------------------------------------------|----------------------------------|
+|                        |                                           |                                  |
 | Practicals/bootcamp    | Data management                           | Eric Le Tortorec                 |
 |                        | Software development                      | Matthieu Bruneaux                |
-|------------------------|-------------------------------------------|----------------------------------|
+|                        |                                           |                                  |
 | Open Science workshops | Orcid                                     | Marja Kokko?                     |
 |                        | Open access for papers, data and software |                                  |
 |                        | Data management plan: how and where       |                                  |
@@ -34,5 +34,5 @@ People who have expressed interest in organizing the course:
 |                        | Licenses                                  |                                  |
 |                        | National services for OS in Finland       |                                  |
 |                        | IT storage at JYU                         | ask Miika Lurminen?              |
-|------------------------|-------------------------------------------|----------------------------------|
+|                        |                                           |                                  |
 | Wrap-up and discussion |                                           | All people available on that day |
