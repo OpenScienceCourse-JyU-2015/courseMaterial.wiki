@@ -1,0 +1,38 @@
+# Preparation progress
+
+People who have expressed interest in organizing the course:
+- Biology department (U. Jyväskylä):
+  + Mikko Mönkkönen (mikko.monkkonen@jyu.fi)
+  + Matthieu Bruneaux (matthieu.d.bruneaux@jyu.fi)
+  + Eric Le Tortorec (eric.letortorec@jyu.fi)
+- Library (U. Jyväskylä):
+  + Pekka Olsbo (pekka.olsbo@jyu.fi)
+  + Matti Lassila (matti.j.lassila@jyu.fi)
+  + Ari Häyrinen (ari.hayrinen@jyu.fi)
+  + Hannu Markkanen (hannu.markkanen@jyu.fi)
+  + Marja Kokko (marja.l.kokko@jyu.fi)
+  + Irene Ylönen (irene.ylonen@jyu.fi)
+- U. Oulu:
+  + Konsta Happonen (Konsta.Happonen@student.oulu.fi)
+
+## People in charge for the different parts
+
+| Part                   | Topic                                     | People                           |
+|------------------------|-------------------------------------------|----------------------------------|
+| Introductory lectures  | Intro to Open Science                     | Mikko Mönkkönen                  |
+|                        | OS policies at JYU                        | ask Antti Auer?                  |
+|                        | Library services related to OS            | Pekka Olsbo                      |
+|------------------------|-------------------------------------------|----------------------------------|
+| Practicals/bootcamp    | Data management                           | Eric Le Tortorec                 |
+|                        | Software development                      | Matthieu Bruneaux                |
+|------------------------|-------------------------------------------|----------------------------------|
+| Open Science workshops | Orcid                                     | Marja Kokko?                     |
+|                        | Open access for papers, data and software |                                  |
+|                        | Data management plan: how and where       |                                  |
+|                        | Data preparation for archiving            | Matti Lassila?                   |
+|                        | Self-archiving manuscripts                |                                  |
+|                        | Licenses                                  |                                  |
+|                        | National services for OS in Finland       |                                  |
+|                        | IT storage at JYU                         | ask Miika Lurminen?              |
+|------------------------|-------------------------------------------|----------------------------------|
+| Wrap-up and discussion |                                           | All people available on that day |

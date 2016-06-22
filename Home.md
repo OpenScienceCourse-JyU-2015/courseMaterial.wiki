@@ -1,5 +1,8 @@
 # Welcome to the course wiki!
 
+*(People involved in preparing the course, please visit this
+[[page|preparation-progress]] to see the progress)*
+
 This course aims at exposing students and young researchers to the ideas and
 practices of reproducible and open science. It will take place at the
 **University of Jyväskylä (Finland)** on **November 14th-22nd**.

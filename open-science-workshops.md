@@ -36,7 +36,7 @@ this topic!)
 
 ## Preparing the data for archiving
 
-**(in charge: ?)**
+**(in charge: Matti?)**
 
 - Description/metadata
 - Data source, format
@@ -46,7 +46,7 @@ this topic!)
 
 ## Self-archiving papers: where and why
 
-**(in charge: Matti?)**
+**(in charge: ?)**
 
 - In Finland: [Tuhat](https://tuhat.halvi.helsinki.fi/portal/)
 - Worldwide: [arXiv](https://arxiv.org/), [bioRxiv](http://biorxiv.org/)
