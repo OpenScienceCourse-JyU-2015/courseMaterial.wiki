@@ -1,8 +1,16 @@
 # Before the course
 
-- Material about Open Science to read (a few papers, cf. Helsinki course)
+- **pre-assignment evaluation:** A very short and simple questionnaire to fill
+  to get an idea of the knowledge and expectations of the audience attending
+  the course
+- **your own data:** Think about your data - could you share it at once, as it
+  is? What do you have to do before you can share it? In which format? What
+  extra-information do you need to attach to it to make it useful to others?
+  Can you share all of it, or are some parts confidential?
+- **to-read list:** material about Open Science (a few papers, cf. Helsinki course)
+- **on the web:** links to Open Science and Research pages (e.g. ATT)
 
-## Pre-requisites for the practicals
+## Pre-requisites for the practicals (bootcamp)
 
 Practicals will take place in one of the University computer room. However,
 students can bring their own laptop if they wish to do the practicals on their
@@ -12,7 +20,7 @@ start putting into practice the principles of reproducible science at
 once. However, this also requires that the students install the required
 software on their laptop *before the course*.
 
-## Softwares needed
+### Softwares needed
 
 Please install the following software on your laptop before the course if you
 wish to use your personal computer. All required softwares are free or
