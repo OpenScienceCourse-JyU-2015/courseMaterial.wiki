@@ -56,7 +56,9 @@ this topic!)
 
 ## Licenses
 
-**(in charge: ?)**
+**(in charge: Matthieu is looking into it but anyone is welcome to take over)**
+
+([[Current notes and material|licenses-notes-and-material]])
 
 - A bit already in the intro?
 - Licenses in open access publishing, for open data
