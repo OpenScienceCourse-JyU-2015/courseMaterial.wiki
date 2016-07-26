@@ -39,6 +39,7 @@ Mattilanniemi).
 - dryad and other repos
 - orcid (other equivalent things?)
 - numfocus (Lorena Barba)
+- open lab notebook: cf. Carl Boettiger's [[http://www.carlboettiger.info/lab-notebook.html][lab notebook]].
 
 * Meeting with people from the Library (2016-06-17)
 
