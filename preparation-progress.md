@@ -37,9 +37,9 @@ People who have expressed interest in organizing the course:
 |                            | Open access for papers, data and software |                                  |
 |                            | Data management plan: how and where       | Ari Häyrinen                                 |
 |                            | Data preparation for archiving            | Matti Lassila?                   |
-|                            | Self-archiving manuscripts                |                                  |
+|                            | Self-archiving manuscripts                | Irene Ylönen                                 |
 |                            | Licenses                                  |                                  |
 |                            | National services for OS in Finland       |                                  |
-|                            | IT storage at JYU                         | ask Miika Lurminen?              |
+|                            | IT storage at JYU                         | ask Miika Nurminen?              |
 |                            |                                           |                                  |
 | **Wrap-up and discussion** |                                           | All people available on that day |
