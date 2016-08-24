@@ -40,6 +40,6 @@ People who have expressed interest in organizing the course:
 |                            | Self-archiving manuscripts                | Irene Ylönen                                 |
 |                            | Licenses                                  |                                  |
 |                            | National services for OS in Finland       |                                  |
-|                            | IT storage at JYU                         | ask Miika Lurminen?              |
+|                            | IT storage at JYU                         | ask Miika Nurminen?              |
 |                            |                                           |                                  |
 | **Wrap-up and discussion** |                                           | All people available on that day |
