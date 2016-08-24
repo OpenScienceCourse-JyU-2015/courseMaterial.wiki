@@ -40,6 +40,15 @@ Mattilanniemi).
 - orcid (other equivalent things?)
 - numfocus (Lorena Barba)
 - open lab notebook: cf. Carl Boettiger's [[http://www.carlboettiger.info/lab-notebook.html][lab notebook]].
+- Docker for reproducible research (cf. Boettiger paper)
+- Change in license for code contributed to larger projects? E.g. Biopython,
+  and how they could or could not change their license without asking to every
+  contributor about it.
+
+* Examples
+
+- Detailed documentation to reproduce the analysis of a paper:
+  http://edwards.sdsu.edu/PhageHosts/
 
 * Meeting with people from the Library (2016-06-17)
 
