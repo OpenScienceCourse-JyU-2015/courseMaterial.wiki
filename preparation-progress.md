@@ -39,7 +39,7 @@ People who have expressed interest in organizing the course:
 |                            |                                           |                                  |
 | **Open Science workshops** | Orcid (two sessions)                      | Marja Kokko                     |
 |                            | Data management plan: how and where       | Ari Häyrinen                                 |
-|                            | Data preparation for archiving            | Matti Lassila?                   |
+|                            | Data preparation for archiving            | Matti Lassila                   |
 |                            | Self-archiving manuscripts                | Irene Ylönen                                 |
 |                            | Licenses                                  |  Matthieu Bruneaux                |
 |                            | National services for OS in Finland       | Ask ATT/CSC/FSD.uta.fi           |
