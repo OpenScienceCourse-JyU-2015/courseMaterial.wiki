@@ -27,7 +27,7 @@ People who have expressed interest in organizing the course:
 | Part                       | Topic                                     | People                           |
 |----------------------------|-------------------------------------------|----------------------------------|
 | **Introductory lectures**  | Intro to Open Science                     | Mikko Mönkkönen                  |
-|                            | Open research process (ethical issues)                     | ask Jessica Parland-von Essen|
+|      (about 45m per talk)  | Open research process (ethical issues)                     | ask Jessica Parland-von Essen|
 |                            | National guidelines presentation            |    Pekka Olsbo                  |
 |                            | OS policies at JYU  (data management package)      | ask Antti Auer?                  |
 |                            | publishing policies and data mgnt principles, metadata|     Antti?                        |
@@ -39,7 +39,7 @@ People who have expressed interest in organizing the course:
 |                            | Software development                      | Matthieu Bruneaux                |
 |                            |                                           |                                  |
 | **Open Science workshops** | Orcid (two sessions)                      | Marja Kokko                     |
-|                            | Data management plan: how and where       | Ari Häyrinen                                 |
+|      (1h45m per session)   | Data management plan: how and where       | Ari Häyrinen                                 |
 |                            | Data preparation for archiving            | Matti Lassila                   |
 |                            | Self-archiving manuscripts (OA journals)  | Irene Ylönen                      |
 |                            | Licenses                                  |  Matthieu Bruneaux                |
