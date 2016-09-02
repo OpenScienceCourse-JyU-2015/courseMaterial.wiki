@@ -27,7 +27,8 @@ People who have expressed interest in organizing the course:
 | Part                       | Topic                                     | People                           |
 |----------------------------|-------------------------------------------|----------------------------------|
 | **Introductory lectures**  | Intro to Open Science                     | Mikko Mönkkönen                  |
-|                            | OS policies at JYU  (data management package)                      | ask Antti Auer?                  |
+|                            | OS policies at JYU  (data management package)      | ask Antti Auer?                  |
+|                            | publishing policies and data mgnt principles|                               |
 |                            | Library services related to OS            | Pekka Olsbo                      |
 |                            |                                           |                                  |
 | **Practicals/bootcamp**    | Data management                           | Eric Le Tortorec                 |
