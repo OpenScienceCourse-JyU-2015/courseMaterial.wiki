@@ -41,7 +41,7 @@ People who have expressed interest in organizing the course:
 |                            | Data management plan: how and where (metadata)       | Ari Häyrinen                                 |
 |                            | Data preparation for archiving            | Matti Lassila?                   |
 |                            | Self-archiving manuscripts                | Irene Ylönen                                 |
-|                            | Licenses                                  |                                  |
+|                            | Licenses                                  |  Matthieu Bruneaux                                |
 |                            | National services for OS in Finland       |                                  |
 |                            | IT storage at JYU (metadata)                         | ask Miika Nurminen?              |
 |                            |                                           |                                  |
