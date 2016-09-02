@@ -27,7 +27,7 @@ People who have expressed interest in organizing the course:
 | Part                       | Topic                                     | People                           |
 |----------------------------|-------------------------------------------|----------------------------------|
 | **Introductory lectures**  | Intro to Open Science                     | Mikko Mönkkönen                  |
-|                            | Open research process                     | ask Jessica Parland-von Essen|
+|                            | Open research process (ethical issues)                     | ask Jessica Parland-von Essen|
 |                            | National guidelines presentation            |    Pekka Olsbo                  |
 |                            | OS policies at JYU  (data management package)      | ask Antti Auer?                  |
 |                            | publishing policies and data mgnt principles, metadata|     Antti?                        |
