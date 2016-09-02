@@ -1,4 +1,3 @@
-# Open Science workshops (Monday Nov. 21st)
 
 Seven different workshops will be proposed. Some workshops will take place in
 parallel sessions while some are plenary workshops. Relevant material will be
