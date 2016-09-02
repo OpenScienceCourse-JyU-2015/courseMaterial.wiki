@@ -17,8 +17,6 @@ the topics.
 
 - **National services for Open Science in Finland** (somebody speaking for ATT/CSC/FSD)
 
-## 11.30-12.30 Lunch break
-
 ## Afternoon sessions
 
 ### 12.30-14.00 (single workshop)
@@ -35,14 +33,14 @@ the topics.
 - **Licenses** (Matthieu Bruneaux)
 - **Orcid** (Marja Kokko/Juuso Marttila)
 
-## Workshop details
+# Workshop details
 
-### Orcid
+## Orcid
 *(Marja Kokko/Juuso Marttila)*
 
 - Used for research and evaluation too
 
-### Data management plan: how to make it and where to archive the data
+## Data management plan: how to make it and where to archive the data
 *(Ari Häyrinen)*
 
 *Note: it is recommended to attend to the "IT storage at JYU" workshop before
@@ -53,7 +51,7 @@ this session*
 - Should this workshop be proposed at two different times?
 - Guidelines for biology/life sciences, digital archives, ethics
 
-### Data preparation for archiving
+## Data preparation for archiving
 *(Matti Lassila)*
 
 - Description/metadata
@@ -62,7 +60,7 @@ this session*
 - A word about ethics? (e.g. data from medical studies/experiments with human
   participants)
 
-### Self-archiving papers and Open Access journals
+## Self-archiving papers and Open Access journals
 *(Irene Ylönen)*
 
 - In Finland: [Tuhat](https://tuhat.halvi.helsinki.fi/portal/)
@@ -71,7 +69,7 @@ this session*
 - Ethical/legal parts
 - Examples and cases
 
-### Licenses
+## Licenses
 *(Matthieu Bruneaux)*
 
 ([[Current notes and material|licenses-notes-and-material]])
@@ -83,7 +81,7 @@ this session*
   [Juliet](http://www.sherpa.ac.uk/juliet/index.php) services for requirements
   by publishers and funders
 
-### National services for Open Science in Finland
+## National services for Open Science in Finland
 *(somebody speaking for ATT/CSC/FSD)*
 
 - [avointiede.fi](http://avointiede.fi/) (in English: [openscience.fi](http://openscience.fi/))
@@ -91,7 +89,7 @@ this session*
 - IDA
 - FSD
 
-### IT storage at JYU
+## IT storage at JYU
 *(Miika Nurminen)*
 
 (short summary)
