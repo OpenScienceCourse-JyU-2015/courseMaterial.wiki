@@ -1,42 +1,58 @@
-# Open Science workshops
+# Open Science workshops (Monday Nov. 21st)
 
-This is a list of eight proposed workshop topics. For similar workshops and
-already available materials, see the
-[Open Science workshop page](https://wiki.helsinki.fi/display/OAviikko/Open+Science+Workshop+20.10.2015)
-from the University of Helsinki.
+Seven different workshops will be proposed. Some workshops will take place in
+parallel sessions while some are plenary workshops. Relevant material will be
+put online after the workshop sessions so that everyone can have access to all
+the topics.
 
-One possibility is also to have workshops and info booths instead of just
-workshops.
+## Morning sessions
 
-(Note: for now the person in charge is just a proposition - please update
-according to your wishes, or suggest people that you think are appropriate for
-this topic!)
+### 9.00-10.00 (parallel workshops)
+
+- **Self-archiving of manuscripts, Open Access journals** (Irene Ylönen)
+
+- **Orcid** (Marja Kokko/Juuso Marttila)
+
+### 10.00-11.30 (single workshop)
+
+- **National services for Open Science in Finland** (somebody speaking for ATT/CSC/FSD)
+
+## Afternoon sessions
+
+### 12.45-14.15 (single workshop)
+
+- **IT storage at JyU** (Miika Nurminen)
+
+### 14.15-15.30 (parallel workshops)
+
+- **Data management plan: how and where** (Ari Häyrinen)
+- **Data preparation for archiving** (Matti Lassila)
+
+### 15.30-16.30 (parallel workshops)
+
+- **Licenses** (Matthieu Bruneaux)
+- **Orcid** (Marja Kokko/Juuso Marttila)
+
+# Workshop details
 
 ## Orcid
-
-**(in charge: Marja?)**
+*(Marja Kokko/Juuso Marttila)*
 
 - Used for research and evaluation too
 
-## Open Access for papers, data and software
-
-**(in charge: ?)**
-
-- Making citable data and software
-- Licenses
-
 ## Data management plan: how to make it and where to archive the data
+*(Ari Häyrinen)*
 
-**(in charge: ?)**
+*Note: it is recommended to attend to the "IT storage at JYU" workshop before
+this session*
 
 - [Tuuli](https://www.dmptuuli.fi/)
 - How to choose an appropriate data repository
 - Should this workshop be proposed at two different times?
 - Guidelines for biology/life sciences, digital archives, ethics
 
-## Preparing the data for archiving
-
-**(in charge: Matti?)**
+## Data preparation for archiving
+*(Matti Lassila)*
 
 - Description/metadata
 - Data source, format
@@ -44,9 +60,8 @@ this topic!)
 - A word about ethics? (e.g. data from medical studies/experiments with human
   participants)
 
-## Self-archiving papers: where and why
-
-**(in charge: ?)**
+## Self-archiving papers and Open Access journals
+*(Irene Ylönen)*
 
 - In Finland: [Tuhat](https://tuhat.halvi.helsinki.fi/portal/)
 - Worldwide: [arXiv](https://arxiv.org/), [bioRxiv](http://biorxiv.org/)
@@ -55,8 +70,7 @@ this topic!)
 - Examples and cases
 
 ## Licenses
-
-**(in charge: Matthieu is looking into it but anyone is welcome to take over)**
+*(Matthieu Bruneaux)*
 
 ([[Current notes and material|licenses-notes-and-material]])
 
@@ -67,16 +81,15 @@ this topic!)
   [Juliet](http://www.sherpa.ac.uk/juliet/index.php) services for requirements
   by publishers and funders
 
-## National services in Finland
-
-**(in charge: ?)**
+## National services for Open Science in Finland
+*(somebody speaking for ATT/CSC/FSD)*
 
 - [avointiede.fi](http://avointiede.fi/) (in English: [openscience.fi](http://openscience.fi/))
 - CSC
 - IDA
+- FSD
 
 ## IT storage at JYU
+*(Miika Nurminen)*
 
-**(in charge: ?)**
-
-(ask Miika Lurminen about this?)
+(short summary)
