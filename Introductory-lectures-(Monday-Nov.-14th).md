@@ -1,5 +1,3 @@
-# Introductory lectures (Monday Nov. 14th)
-
 ### 9.00: Introduction to Open Science
 *Mikko Mönkkönen*
 
