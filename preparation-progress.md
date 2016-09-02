@@ -32,7 +32,8 @@ People who have expressed interest in organizing the course:
 |                            | OS policies at JYU  (data management package)      | ask Antti Auer?                  |
 |                            | publishing policies and data mgnt principles, metadata|     Antti?                        |
 |                            | Library services related to OS            | Pekka Olsbo                      |
-|                            | Lightning talks about OS workshops            |                      |
+|                            | Open Review process                       | Check with Mikko or Janne|
+|                    | Lightning talks about OS workshops            |                      |
 |                            |                                           |                                  |
 | **Practicals/bootcamp**    | Data management                           | Eric Le Tortorec                 |
 |                            | Software development                      | Matthieu Bruneaux                |
@@ -40,7 +41,7 @@ People who have expressed interest in organizing the course:
 | **Open Science workshops** | Orcid (two sessions)                      | Marja Kokko                     |
 |                            | Data management plan: how and where       | Ari Häyrinen                                 |
 |                            | Data preparation for archiving            | Matti Lassila                   |
-|                            | Self-archiving manuscripts                | Irene Ylönen                                 |
+|                            | Self-archiving manuscripts (OA journals)  | Irene Ylönen                      |
 |                            | Licenses                                  |  Matthieu Bruneaux                |
 |                            | National services for OS in Finland       | Ask ATT/CSC/FSD.uta.fi           |
 |                            | IT storage at JYU                         | ask Miika Nurminen?              |
