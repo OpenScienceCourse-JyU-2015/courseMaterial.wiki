@@ -8,7 +8,7 @@
 - [[Home|Home]]
 - **Course plan**
   + [[Introductory lectures|introductory-lectures]]
-  + [[Bootcamp|bootcamp]]
+  + [[Bootcamp|Bootcamp-\(Tuesday-Nov.-15th-to-Thursday-Nov.-17th\).md]]
   + [[Open Science workshops|Open-science-workshops-(Monday-Nov.-21st)]]
 - **Practical details**
   + [[Aims of the course|aims-of-the-course]]
