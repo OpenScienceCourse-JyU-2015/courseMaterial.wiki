@@ -15,7 +15,9 @@ the course might differ)
   - *Data organisation (afternoon)*
 	+ Data organisation in spreadsheets
       ([Data Carpentry lesson](http://www.datacarpentry.org/spreadsheet-ecology-lesson/))
-	+ Tidy data 
+	+ Tidy data
+	  - tidy data from Data Carpentry: [link](http://stat545.com/bit002_tidying-lotr-data.html)
+	  - tidy data functions for Python: [link](http://pandas.pydata.org/pandas-docs/stable/generated/pandas.melt.html)
 	+ Data management with SQL
       ([Data Carpentry lesson](http://www.datacarpentry.org/sql-ecology-lesson/),
 	  [Software Carpentry lesson](http://swcarpentry.github.io/sql-novice-survey/))
