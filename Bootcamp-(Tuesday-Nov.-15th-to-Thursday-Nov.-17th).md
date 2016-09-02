@@ -33,7 +33,7 @@ the course might differ)
 	+ [Software Carpentry lesson](http://swcarpentry.github.io/git-novice/),
       [Turku workshop](https://github.com/mdjbru-teaching-material/turku_course/blob/master/course-material/version-control-with-git/intro-git.org)
 - **Day three (Thu Nov 17th):**
-  - **A case study: from data to analysis**
+  **A case study: from data to analysis**
   - *Data processing*
     + Tidying data
 	+ Importing data into SQL database
