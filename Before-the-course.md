@@ -1,5 +1,3 @@
-# Before the course
-
 - **pre-assignment evaluation:** A very short and simple questionnaire to fill
   to get an idea of the knowledge and expectations of the audience attending
   the course

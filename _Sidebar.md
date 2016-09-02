@@ -7,13 +7,13 @@
 
 - [[Home|Home]]
 - **Course plan**
-  + [[Introductory lectures|introductory-lectures]]
+  + [[Introductory lectures|Introductory-lectures-(Monday-Nov.-14th)]]
   + [[Bootcamp|Bootcamp-(Tuesday-Nov.-15th-to-Thursday-Nov.-17th)]]
   + [[Open Science workshops|Open-science-workshops-(Monday-Nov.-21st)]]
 - **Practical details**
-  + [[Aims of the course|aims-of-the-course]]
-  + [[Audience and credits|audience-and-credits]]
-  + [[Schedule|schedule]]
-  + [[Before the course|before-the-course]]
-- [[Resources|resources]]
-- [[Preparation progress|preparation-progress]]
+  + [[Aims of the course|Aims-of-the-course]]
+  + [[Audience and credits|Audience-and-credits]]
+  + [[Schedule|Schedule]]
+  + [[Before the course|Before-the-course]]
+- [[Resources|Resources]]
+- [[Preparation progress|Preparation-progress]]

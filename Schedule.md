@@ -1,5 +1,3 @@
-# Schedule
-
 (The schedule is only tentative for now, but rooms are already booked)
 
 - Nov, 14th (Mon) **Ambiotica, YAB310**: Introduction to Open

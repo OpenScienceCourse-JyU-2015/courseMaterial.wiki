@@ -1,5 +1,3 @@
-# Aims of the course
-
 This course aims at exposing students and young researchers to the **ideas**
 and **practices** of reproducible and open science. The objective is to make
 more concrete the concepts of open science which are being put forward more and
@@ -14,7 +12,7 @@ course, such as data management planning and data and publication copyright
 issues, are prerequisites for openness, but also **useful skills without any
 commitment to openness**".
 
-# Learning outcomes
+## Learning outcomes
 
 At the end of the course, one will know:
 - what are the precise, key concepts of **Open Science**

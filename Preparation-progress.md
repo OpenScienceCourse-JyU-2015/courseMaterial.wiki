@@ -1,5 +1,3 @@
-# Preparation progress
-
 ## Next step
 
 - Working collaboratively on the wiki pages to complete the contents
