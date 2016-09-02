@@ -1,42 +1,48 @@
 # Introductory lectures (Monday Nov. 14th)
 
-## 9.00: Introduction to Open Science - Mikko Mönkkönen
+### 9.00: Introduction to Open Science
+*Mikko Mönkkönen*
 
-(short summary of the talk)
+- (short summary of the talk)
 
-## 9.45: Open Research Process - Jessica Parland-von Essen
+### 9.45: Open Research Process
+*Jessica Parland-von Essen*
 
 - How is Open Research implemented?
 - A word about ethical issues
 
-## 10.30: Finnish National Guidelines for Open Science - Pekka Olsbo
+### 10.30: Finnish National Guidelines for Open Science
+*Pekka Olsbo*
 
-(short summary of the talk)
+- (short summary of the talk)
 
-## 11.15-12.30: Lunch break
+### 11.15-12.30: Lunch break
 
 - The closest cafeterias are Ylistö and Kvarkki restaurants.
 
-## 12.30: Open Science Policies at JyU - Antti Auer
+### 12.30: Open Science Policies at JyU
+*Antti Auer*
 
 - Publishing policies
 - Data management principles and packages
 - A word about metadata
 - Link with research funding applications
 
-## 13.30: JyU Library Services Related to Open Science - Pekka Olsbo
+### 13.30: JyU Library Services Related to Open Science
+*Pekka Olsbo*
 
-(short summary of the talk)
+-(short summary of the talk)
 - Open Science center
 - Data management and archiving?
 
-## 14.15: Open Review - Mikko or Janne?
+### 14.15: Open Review
+*Mikko or Janne?*
 
-(short summary of the talk)
+-(short summary of the talk)
 
-## 15.00-15.30: Break
+### 15.00-15.30: Break
 
-## 15.30: Lightning Talks about the Bootcamp and Open Science Workshops
+### 15.30: Lightning Talks about the Bootcamp and Open Science Workshops
 
 (Max. 10 minutes presentation for each workshop)
 

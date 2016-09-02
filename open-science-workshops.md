@@ -1,11 +1,11 @@
-# Open Science workshops
+# Open Science workshops (Monday Nov. 21st)
 
 Seven different workshops will be proposed. Some workshops will take place in
 parallel sessions while some are plenary workshops. Relevant material will be
 put online after the workshop sessions so that everyone can have access to all
 the topics.
 
-## Timetable (Monday Nov. 21st)
+## Morning sessions
 
 ### 9.00-10.00 (parallel workshops)
 
@@ -17,7 +17,9 @@ the topics.
 
 - **National services for Open Science in Finland** (somebody speaking for ATT/CSC/FSD)
 
-### 11.30-12.30 Lunch break
+## 11.30-12.30 Lunch break
+
+## Afternoon sessions
 
 ### 12.30-14.00 (single workshop)
 
@@ -43,8 +45,8 @@ the topics.
 ### Data management plan: how to make it and where to archive the data
 *(Ari Häyrinen)*
 
-**Note: it is recommended to attend to the "IT storage at JYU" workshop before
-this session**
+*Note: it is recommended to attend to the "IT storage at JYU" workshop before
+this session*
 
 - [Tuuli](https://www.dmptuuli.fi/)
 - How to choose an appropriate data repository
