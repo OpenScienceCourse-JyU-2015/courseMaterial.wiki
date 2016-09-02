@@ -1,5 +1,3 @@
-# Bootcamp
-
 (Teachers: Eric Le Tortorec and Matthieu Bruneaux)
 
 (Note: the provided links are for illustrative purpose, the actual content of
@@ -35,21 +33,11 @@ the course might differ)
 	+ [Software Carpentry lesson](http://swcarpentry.github.io/git-novice/),
       [Turku workshop](https://github.com/mdjbru-teaching-material/turku_course/blob/master/course-material/version-control-with-git/intro-git.org)
 - **Day three (Thu Nov 17th):**
-  - *Testing (morning)*
-	+ Code testing in Python
-	+ Code coverage
-	+ [Software Carpentry lesson](http://katyhuff.github.io/python-testing/),
-      [Turku workshop](https://github.com/mdjbru-teaching-material/turku_course/blob/master/course-material/testing-and-code-coverage/testing.md)
-  - *Data processing with Python (afternoon)*
-    + Reading a table in Python
-	+ Interface between SQL and Python
-  
-## Others
-  
-List of other (non-priority) topics from which we can take if needed (about
-half a day per topic?). Note that those are rather for advanced training
-already, and probably not a good choice for an introductory course:
-- `make`
-- Python documentation
-- code profiling
-- virtual environments
+  - **A case study: from data to analysis**
+  - *Data processing*
+    + Tidying data
+	+ Importing data into SQL database
+  - *Data analysis*
+    + Loading data from text file and SQL into Python
+	+ Analysing data in Python with Pandas
+	+ Sharing the code
