@@ -4,12 +4,14 @@ parallel sessions while some are plenary workshops. Relevant material will be
 put online after the workshop sessions so that everyone can have access to all
 the topics.
 
+**Note:** Participants should bring their own laptop to participate effectively
+in the workshops and get the most out of it!
+
 ## Morning sessions
 
 ### 9.00-10.00 (parallel workshops)
 
 - **Self-archiving of manuscripts, Open Access journals** (Irene Ylönen)
-
 - **Orcid** (Marja Kokko/Juuso Marttila)
 
 ### 10.00-11.30 (single workshop)
@@ -18,9 +20,10 @@ the topics.
 
 ## Afternoon sessions
 
-### 12.45-14.15 (single workshop)
+### 12.45-14.15 (parallel workshops)
 
 - **IT storage at JyU** (ask Miika Nurminen)
+- **Finding, using and citing Open Data** (ask Konsta Happonen)
 
 ### 14.15-15.30 (parallel workshops)
 
@@ -34,10 +37,39 @@ the topics.
 
 # Workshop details
 
+## Self-archiving papers and Open Access journals
+*(Irene Ylönen)*
+
+- In Finland: [Tuhat](https://tuhat.halvi.helsinki.fi/portal/)
+- Worldwide: [arXiv](https://arxiv.org/), [bioRxiv](http://biorxiv.org/)
+- Also: [Research Gate](https://www.researchgate.net/)
+- Ethical/legal parts
+- Examples and cases
+
 ## Orcid
 *(Marja Kokko/Juuso Marttila)*
 
 - Used for research and evaluation too
+
+## National services for Open Science in Finland
+*(somebody speaking for ATT/CSC/FSD)*
+
+- [avointiede.fi](http://avointiede.fi/) (in English: [openscience.fi](http://openscience.fi/))
+- CSC
+- IDA
+- FSD
+
+## IT storage at JYU
+*(Miika Nurminen)*
+
+- (short summary)
+
+## Finding, using and citing Open Data
+*(Konsta Happonen)*
+
+- Finding Open Data
+- Using Data repositories
+- Data citation practices
 
 ## Data management plan: how to make it and where to archive the data
 *(Ari Häyrinen)*
@@ -59,15 +91,6 @@ this session*
 - A word about ethics? (e.g. data from medical studies/experiments with human
   participants)
 
-## Self-archiving papers and Open Access journals
-*(Irene Ylönen)*
-
-- In Finland: [Tuhat](https://tuhat.halvi.helsinki.fi/portal/)
-- Worldwide: [arXiv](https://arxiv.org/), [bioRxiv](http://biorxiv.org/)
-- Also: [Research Gate](https://www.researchgate.net/)
-- Ethical/legal parts
-- Examples and cases
-
 ## Licenses
 *(Matthieu Bruneaux)*
 
@@ -79,16 +102,3 @@ this session*
 - Cf. also [Romeo](http://www.sherpa.ac.uk/romeo/index.php) and
   [Juliet](http://www.sherpa.ac.uk/juliet/index.php) services for requirements
   by publishers and funders
-
-## National services for Open Science in Finland
-*(somebody speaking for ATT/CSC/FSD)*
-
-- [avointiede.fi](http://avointiede.fi/) (in English: [openscience.fi](http://openscience.fi/))
-- CSC
-- IDA
-- FSD
-
-## IT storage at JYU
-*(Miika Nurminen)*
-
-(short summary)
