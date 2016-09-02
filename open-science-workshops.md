@@ -29,6 +29,8 @@ this topic!)
 
 **(in charge: ?)**
 
+**Note: attendees should also attend to the "IT storage at JYU" workshop before this session**
+
 - [Tuuli](https://www.dmptuuli.fi/)
 - How to choose an appropriate data repository
 - Should this workshop be proposed at two different times?
