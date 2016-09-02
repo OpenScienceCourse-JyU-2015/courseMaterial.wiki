@@ -12,4 +12,4 @@
   [Data Carpentry](http://www.datacarpentry.org/).
 - Nov, 21st (Mon) **Ambiotica, YAB305 and YAB310**: Open Science
   workshops (*discussions and practicals* - one day)
-- Nov, 22nd (Tue) **Ambiotica, YAB310**: Wrapping-up (one day)
+- Nov, 22nd (Tue) **Ambiotica, YAB310**: Wrapping-up/discussion (morning)
