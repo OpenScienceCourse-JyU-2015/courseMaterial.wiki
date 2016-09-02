@@ -20,7 +20,7 @@ the topics.
 
 ### 12.45-14.15 (single workshop)
 
-- **IT storage at JyU** (Miika Nurminen)
+- **IT storage at JyU** (ask Miika Nurminen)
 
 ### 14.15-15.30 (parallel workshops)
 
