@@ -31,14 +31,14 @@
 ### 13.30: JyU Library Services Related to Open Science
 *Pekka Olsbo*
 
--(short summary of the talk)
+- (short summary of the talk)
 - Open Science center
 - Data management and archiving?
 
 ### 14.15: Open Review
 *Mikko or Janne?*
 
--(short summary of the talk)
+- (short summary of the talk)
 
 ### 15.00-15.30: Break
 
