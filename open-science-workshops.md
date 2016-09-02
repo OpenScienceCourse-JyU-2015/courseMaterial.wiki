@@ -19,16 +19,16 @@ the topics.
 
 ## Afternoon sessions
 
-### 12.30-14.00 (single workshop)
+### 12.45-14.15 (single workshop)
 
 - **IT storage at JyU** (Miika Nurminen)
 
-### 14.00-15.15 (parallel workshops)
+### 14.15-15.30 (parallel workshops)
 
 - **Data management plan: how and where** (Ari Häyrinen)
 - **Data preparation for archiving** (Matti Lassila)
 
-### 15.15-16.15 (parallel workshops)
+### 15.30-16.30 (parallel workshops)
 
 - **Licenses** (Matthieu Bruneaux)
 - **Orcid** (Marja Kokko/Juuso Marttila)
