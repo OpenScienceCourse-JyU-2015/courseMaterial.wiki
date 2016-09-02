@@ -33,7 +33,7 @@ People who have expressed interest in organizing the course:
 | **Practicals/bootcamp**    | Data management                           | Eric Le Tortorec                 |
 |                            | Software development                      | Matthieu Bruneaux                |
 |                            |                                           |                                  |
-| **Open Science workshops** | Orcid                                     | Marja Kokko?                     |
+| **Open Science workshops** | Orcid                                     | Marja Kokko                     |
 |                            | Open access for papers, data and software |                                  |
 |                            | Data management plan: how and where       | Ari Häyrinen                                 |
 |                            | Data preparation for archiving            | Matti Lassila?                   |
