@@ -27,21 +27,22 @@ People who have expressed interest in organizing the course:
 | Part                       | Topic                                     | People                           |
 |----------------------------|-------------------------------------------|----------------------------------|
 | **Introductory lectures**  | Intro to Open Science                     | Mikko Mönkkönen                  |
-|                            | OS policies at JYU  (data management package)      | ask Antti Auer?                  |
-|                            | publishing policies and data mgnt principles, metadata|                               |
-|                            | Library services related to OS            | Pekka Olsbo                      |
+|                            | Open research process                     | ask Jessica?|
 |                            | National guidelines presentation            |    Pekka Olsbo                  |
+|                            | OS policies at JYU  (data management package)      | ask Antti Auer?                  |
+|                            | publishing policies and data mgnt principles, metadata|     Antti?                        |
+|                            | Library services related to OS            | Pekka Olsbo                      |
 |                            | Lightning talks about OS workshops            |                      |
 |                            |                                           |                                  |
 | **Practicals/bootcamp**    | Data management                           | Eric Le Tortorec                 |
 |                            | Software development                      | Matthieu Bruneaux                |
 |                            |                                           |                                  |
-| **Open Science workshops** | Orcid                                     | Marja Kokko                     |
+| **Open Science workshops** | Orcid (two sessions)                      | Marja Kokko                     |
 |                            | Data management plan: how and where       | Ari Häyrinen                                 |
 |                            | Data preparation for archiving            | Matti Lassila?                   |
 |                            | Self-archiving manuscripts                | Irene Ylönen                                 |
-|                            | Licenses                                  |  Matthieu Bruneaux                                |
-|                            | National services for OS in Finland       |                                  |
+|                            | Licenses                                  |  Matthieu Bruneaux                |
+|                            | National services for OS in Finland       | Ask ATT/CSC/FSD.uta.fi           |
 |                            | IT storage at JYU                         | ask Miika Nurminen?              |
 |                            |                                           |                                  |
 | **Wrap-up and discussion** |                                           | All people available on that day |
