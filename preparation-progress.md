@@ -38,7 +38,7 @@ People who have expressed interest in organizing the course:
 | **Practicals/bootcamp**    | Data management                           | Eric Le Tortorec                 |
 |                            | Software development                      | Matthieu Bruneaux                |
 |                            |                                           |                                  |
-| **Open Science workshops** | Orcid (two sessions)                      | Marja Kokko                     |
+| **Open Science workshops** | Orcid (two sessions)                      | Marja Kokko/Juuso Marttila            |
 |                            | IT storage at JYU                         | ask Miika Nurminen?              |
 |      (1h45m per session)   | Data management plan: how and where       | Ari Häyrinen                                 |
 |                            | Data preparation for archiving            | Matti Lassila                   |
