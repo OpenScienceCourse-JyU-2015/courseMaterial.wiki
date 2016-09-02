@@ -3,7 +3,7 @@
 ## Next step
 
 - Working collaboratively on the wiki pages to complete the contents
-- Next meeting: planned for beginning of September 2016
+- Next meeting: planned for Nov. 1st at 9am, B338 (Uni. Library)
 
 ## List of people involved
 
@@ -40,7 +40,7 @@ People who have expressed interest in organizing the course:
 |                            | Software development                                   | Matthieu Bruneaux                |
 |                            |                                                        |                                  |
 | **Open Science workshops** | Orcid (two sessions)                                   | Marja Kokko/Juuso Marttila       |
-| (1h45m per session)        | IT storage at JYU                                      | ask Miika Nurminen?              |
+| (1h-1h30m per session)     | IT storage at JYU                                      | ask Miika Nurminen?              |
 |                            | Data management plan: how and where                    | Ari Häyrinen                     |
 |                            | Data preparation for archiving                         | Matti Lassila                    |
 |                            | Self-archiving manuscripts (OA journals)               | Irene Ylönen                     |

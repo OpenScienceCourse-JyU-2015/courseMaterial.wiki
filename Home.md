@@ -26,7 +26,6 @@ For more practical details:
 + [[Aims of the course|aims-of-the-course]]
 + [[Audience and credits|audience-and-credits]]
 + [[Schedule|schedule]]
-+ [[Speakers and teachers|speakers-teachers]]
 + [[Before the course|before-the-course]]
 
 ## Other resources

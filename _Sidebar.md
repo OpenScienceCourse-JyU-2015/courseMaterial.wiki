@@ -9,12 +9,11 @@
 - **Course plan**
   + [[Introductory lectures|introductory-lectures]]
   + [[Bootcamp|bootcamp]]
-  + [[Open Science workshops|open-science-workshops]]
+  + [[Open Science workshops|Open-science-workshops-(Monday-Nov.-21st)]]
 - **Practical details**
   + [[Aims of the course|aims-of-the-course]]
   + [[Audience and credits|audience-and-credits]]
   + [[Schedule|schedule]]
-  + [[Speakers and teachers|speakers-teachers]]
   + [[Before the course|before-the-course]]
 - [[Resources|resources]]
 - [[Preparation progress|preparation-progress]]
