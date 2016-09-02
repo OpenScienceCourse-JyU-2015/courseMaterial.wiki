@@ -47,3 +47,13 @@ People who have expressed interest in organizing the course:
 |                            | National services for OS in Finland       | Ask ATT/CSC/FSD.uta.fi           |
 |                            |                                           |                                  |
 | **Wrap-up and discussion** |                                           | All people available on that day |
+
+
+Schedule for workshops:
+
+
+|1) 1h | Self-archiving manuscripts (OA journals)  |Orcid |
+|2) 1h45m|National services for OS in Finland   | 
+|3) 1h45m| IT storage at JYU                         |   
+|4) 1h45m| Data management plan: how and where       |Data preparation for archiving            |
+|5) 1h | Licenses  | Orcid  |
