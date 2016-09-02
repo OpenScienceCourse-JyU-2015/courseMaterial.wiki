@@ -28,7 +28,7 @@ People who have expressed interest in organizing the course:
 |----------------------------|-------------------------------------------|----------------------------------|
 | **Introductory lectures**  | Intro to Open Science                     | Mikko Mönkkönen                  |
 |                            | OS policies at JYU  (data management package)      | ask Antti Auer?                  |
-|                            | publishing policies and data mgnt principles|                               |
+|                            | publishing policies and data mgnt principles, metadata|                               |
 |                            | Library services related to OS            | Pekka Olsbo                      |
 |                            | National guidelines presentation            |    Pekka Olsbo                  |
 |                            | Lightning talks about OS workshops            |                      |
@@ -38,11 +38,11 @@ People who have expressed interest in organizing the course:
 |                            |                                           |                                  |
 | **Open Science workshops** | Orcid                                     | Marja Kokko                     |
 |                            | Open access for papers, data and software |                                  |
-|                            | Data management plan: how and where (metadata)       | Ari Häyrinen                                 |
+|                            | Data management plan: how and where       | Ari Häyrinen                                 |
 |                            | Data preparation for archiving            | Matti Lassila?                   |
 |                            | Self-archiving manuscripts                | Irene Ylönen                                 |
 |                            | Licenses                                  |  Matthieu Bruneaux                                |
 |                            | National services for OS in Finland       |                                  |
-|                            | IT storage at JYU (metadata)                         | ask Miika Nurminen?              |
+|                            | IT storage at JYU                         | ask Miika Nurminen?              |
 |                            |                                           |                                  |
 | **Wrap-up and discussion** |                                           | All people available on that day |
