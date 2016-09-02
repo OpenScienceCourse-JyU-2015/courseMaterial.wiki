@@ -30,6 +30,9 @@ People who have expressed interest in organizing the course:
 |                            | OS policies at JYU  (data management package)      | ask Antti Auer?                  |
 |                            | publishing policies and data mgnt principles|                               |
 |                            | Library services related to OS            | Pekka Olsbo                      |
+|                            | National guidelines presentation            |                      |
+|                            | Lightning talks about OS workshops            |                      |
+
 |                            |                                           |                                  |
 | **Practicals/bootcamp**    | Data management                           | Eric Le Tortorec                 |
 |                            | Software development                      | Matthieu Bruneaux                |
