@@ -33,8 +33,8 @@
 - Open Science center
 - Data management and archiving?
 
-### 14.15: Open Review
-*Mikko or Janne?*
+### 14.15: Open Science and Peer review: the example of Peerage of Science
+*Janne-Tuomas Seppänen*
 
 - (short summary of the talk)
 
