@@ -34,4 +34,5 @@ For more practical details:
 - [Corresponding workshop about Open science, Helsinki (2015)](https://wiki.helsinki.fi/display/OAviikko/Open+Science+Workshop+20.10.2015)
 - [A Quick Introduction to Version Control with Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
 - [Best Practices for Scientific Computing](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745)
+- [Good Enough Practices for Scientific Computing](http://swcarpentry.github.io/good-enough-practices-in-scientific-computing/)
 - [Nine simple ways to make it easier to (re)use your data](http://library.queensu.ca/ojs/index.php/IEE/article/view/4608)
