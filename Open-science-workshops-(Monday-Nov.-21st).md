@@ -40,9 +40,9 @@ in the workshops and get the most out of it!
 ## Self-archiving papers and Open Access journals
 *(Irene Ylönen)*
 
-- In Finland: [Tuhat](https://tuhat.halvi.helsinki.fi/portal/)
+- Parallel publishing in JYX 
 - Worldwide: [arXiv](https://arxiv.org/), [bioRxiv](http://biorxiv.org/)
-- Also: [Research Gate](https://www.researchgate.net/)
+- Also: self-archiving in [Research Gate](https://www.researchgate.net/)
 - Ethical/legal parts
 - Examples and cases
 
