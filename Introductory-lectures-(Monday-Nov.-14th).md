@@ -4,7 +4,7 @@
 - (short summary of the talk)
 
 ### 9.45: Open Research Process
-*Ask Jessica Parland-von Essen*
+*Jessica Parland-von Essen unreachable, look for someone else*
 
 - How is Open Research implemented?
 - A word about ethical issues
@@ -19,7 +19,7 @@
 - The closest cafeterias are Ylistö and Kvarkki restaurants.
 
 ### 12.30: Open Science Policies at JyU
-*Ask Antti Auer*
+*Antti Auer*
 
 - Publishing policies
 - Data management principles and packages

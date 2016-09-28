@@ -22,8 +22,8 @@ in the workshops and get the most out of it!
 
 ### 12.45-14.15 (parallel workshops)
 
-- **IT storage at JyU** (ask Miika Nurminen)
-- **Finding, using and citing Open Data** (ask Konsta Happonen)
+- **IT storage at JyU** (Miika Nurminen)
+- **Finding, using and citing Open Data** (Konsta Happonen)
 
 ### 14.15-15.30 (parallel workshops)
 
