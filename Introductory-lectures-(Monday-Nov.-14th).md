@@ -4,7 +4,7 @@
 - (short summary of the talk)
 
 ### 9.45: Open Research Process
-*Jessica Parland-von Essen unreachable, look for someone else*
+*Jessica Parland-von Essen*
 
 - How is Open Research implemented?
 - A word about ethical issues

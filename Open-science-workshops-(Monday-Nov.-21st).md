@@ -33,7 +33,7 @@ in the workshops and get the most out of it!
 ### 15.30-16.30 (parallel workshops)
 
 - **Licenses** (Matthieu Bruneaux)
-- **Orcid** (Marja Kokko/Juuso Marttila)
+- **Orcid** (Matti Rajahonka)
 
 # Workshop details
 
@@ -47,7 +47,7 @@ in the workshops and get the most out of it!
 - Examples and cases
 
 ## Orcid
-*(Marja Kokko/Juuso Marttila)*
+*(Matti Rajahonka)*
 
 - Used for research and evaluation too
 
