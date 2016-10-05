@@ -12,7 +12,7 @@ in the workshops and get the most out of it!
 ### 9.00-10.00 (parallel workshops)
 
 - **Self-archiving of manuscripts, Open Access journals** (Irene Ylönen)
-- **Orcid** (Marja Kokko/Juuso Marttila)
+- **Orcid** (Matti Rajahonka)
 
 ### 10.00-11.30 (single workshop)
 
