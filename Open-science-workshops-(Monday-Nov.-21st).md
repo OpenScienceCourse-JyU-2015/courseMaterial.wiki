@@ -16,7 +16,8 @@ in the workshops and get the most out of it!
 
 ### 10.00-11.30 (single workshop)
 
-- **National services for Open Science in Finland** (somebody speaking for ATT/CSC/FSD)
+- **Hands-on introduction to using CSC's Taito server** (Matthieu Bruneaux)
+(**Note:** to be confirmed!)
 
 ## Afternoon sessions
 
@@ -55,13 +56,15 @@ in the workshops and get the most out of it!
 - Create your own account
 - How to update your publication list
 
-## National services for Open Science in Finland
-*(somebody speaking for ATT/CSC/FSD)*
+## Hands-on introduction to using CSC's Taito server
+*(Matthieu Bruneaux)*
 
-- [avointiede.fi](http://avointiede.fi/) (in English: [openscience.fi](http://openscience.fi/))
-- CSC
-- IDA
-- FSD
+(*Note:* to be confirmed)
+
+- Logging to CSC Taito server
+- Moving data to and from the server
+- Preparing and submitting a job
+- Job management
 
 ## IT storage at JYU
 *(Miika Nurminen)*
