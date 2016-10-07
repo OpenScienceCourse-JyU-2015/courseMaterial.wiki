@@ -11,8 +11,8 @@ in the workshops and get the most out of it!
 
 ### 9.00-10.00 (parallel workshops)
 
-- **Self-archiving of manuscripts, Open Access journals** (Irene Ylönen)
-- **Orcid** (Marja Kokko/Juuso Marttila)
+- **Open Access Publishing: Self-archiving & Open Access journals** (Irene Ylönen)
+- **Orcid** (Matti Rajahonka)
 
 ### 10.00-11.30 (single workshop)
 
@@ -37,19 +37,23 @@ in the workshops and get the most out of it!
 
 # Workshop details
 
-## Self-archiving papers and Open Access journals
+## Open Access Publishing: Self-archiving & Open Access journals
 *(Irene Ylönen)*
 
-- Parallel publishing in JYX 
+- Parallel publishing in JYX - easy & profitable
 - Worldwide: [arXiv](https://arxiv.org/), [bioRxiv](http://biorxiv.org/)
 - Also: self-archiving in [Research Gate](https://www.researchgate.net/)
 - Ethical/legal parts
 - Examples and cases
+- Few points about open access journals: the predatory publishers and how to avoid them
 
 ## Orcid
 *(Matti Rajahonka)*
 
-- Used for research and evaluation too
+- Global Researcher id and publication list
+- Used by publishers and research evaluators
+- Create your own account
+- How to update your publication list
 
 ## National services for Open Science in Finland
 *(somebody speaking for ATT/CSC/FSD)*
