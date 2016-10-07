@@ -50,7 +50,10 @@ in the workshops and get the most out of it!
 ## Orcid
 *(Matti Rajahonka)*
 
-- Used for research and evaluation too
+- Global Researcher id and publication list
+- Used by publishers and research evaluators
+- Create your own account
+- How to update your publication list
 
 ## National services for Open Science in Finland
 *(somebody speaking for ATT/CSC/FSD)*
