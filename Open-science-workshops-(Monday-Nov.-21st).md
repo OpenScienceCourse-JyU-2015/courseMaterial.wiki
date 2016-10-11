@@ -1,5 +1,5 @@
 
-Seven different workshops will be proposed. Some workshops will take place in
+Eigth different workshops will be proposed. Some workshops will take place in
 parallel sessions while some are plenary workshops. Relevant material will be
 put online after the workshop sessions so that everyone can have access to all
 the topics.
