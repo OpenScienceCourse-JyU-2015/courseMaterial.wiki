@@ -1,7 +1,7 @@
 (Teachers: Eric Le Tortorec and Matthieu Bruneaux)
 
-(Note: the provided links are for illustrative purpose, the actual content of
-the course might differ)
+(Note: the plan might still change before the course, and the provided links
+are for illustrative purpose only)
 
 - **Day one (Tue Nov 15th):**
   - *Introduction to the Unix shell (morning)*

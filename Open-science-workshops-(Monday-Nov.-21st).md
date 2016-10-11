@@ -4,8 +4,9 @@ parallel sessions while some are plenary workshops. Relevant material will be
 put online after the workshop sessions so that everyone can have access to all
 the topics.
 
-**Note:** Participants should bring their own laptop to participate effectively
-in the workshops and get the most out of it!
+**Note:** Participants are strongly encouraged to bring their own laptop if
+they can to participate effectively in the workshops and get the most out of
+it!
 
 ## Morning sessions
 
@@ -17,7 +18,7 @@ in the workshops and get the most out of it!
 ### 10.00-11.30 (single workshop)
 
 - **Hands-on introduction to using CSC's Taito server** (Matthieu Bruneaux)
-(**Note:** to be confirmed!)
+(**Note:** access to CSC servers for the course to be confirmed)
 
 ## Afternoon sessions
 
@@ -69,8 +70,6 @@ in the workshops and get the most out of it!
 ## IT storage at JYU
 *(Miika Nurminen)*
 
-- (short summary)
-
 ## Finding, using and citing Open Data
 *(Konsta Happonen)*
 
@@ -86,26 +85,15 @@ this session*
 
 - [Tuuli](https://www.dmptuuli.fi/)
 - How to choose an appropriate data repository
-- Should this workshop be proposed at two different times?
-- Guidelines for biology/life sciences, digital archives, ethics
 
 ## Data preparation for archiving
 *(Matti Lassila)*
 
 - Description/metadata
 - Data source, format
-- Tidy data (maybe this can be also presented during the bootcamp part)
-- A word about ethics? (e.g. data from medical studies/experiments with human
-  participants)
+- Tidy data
 
 ## Licenses
 *(Matthieu Bruneaux)*
 
-([[Current notes and material|licenses-notes-and-material]])
-
-- A bit already in the intro?
-- Licenses in open access publishing, for open data
-- Also: what is the view of publishers/funders about this?
-- Cf. also [Romeo](http://www.sherpa.ac.uk/romeo/index.php) and
-  [Juliet](http://www.sherpa.ac.uk/juliet/index.php) services for requirements
-  by publishers and funders
+- Licenses in open access publishing, for open data and for code

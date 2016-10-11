@@ -92,6 +92,9 @@ List of people interested in participating:
 * Misc
 
 - eLife journal
+- Cf. also [Romeo](http://www.sherpa.ac.uk/romeo/index.php) and
+  [Juliet](http://www.sherpa.ac.uk/juliet/index.php) services for license
+  requirements by publishers and funders
 
 * Announcement email
 
