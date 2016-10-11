@@ -16,5 +16,3 @@
   + [[Schedule|Schedule]]
   + [[Before the course|Before-the-course]]
 - [[Resources|Resources]]
-
-[//]: # - [[Preparation progress|Preparation-progress]]

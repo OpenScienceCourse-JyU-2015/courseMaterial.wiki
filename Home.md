@@ -19,7 +19,7 @@ The course will have three main parts:
 
 + [[Introductory lectures|Introductory-lectures-(Monday-Nov.-14th)]] (1 day)
 + [[Bootcamp|Bootcamp-(Tuesday-Nov.-15th-to-Thursday-Nov.-17th)]] (3 days)
-+ [[Open Science workshops|Open-science-workshops-(Monday-Nov.-21st)]] (1.5 day)
++ [[Open Science workshops|Open-science-workshops-(Monday-Nov.-21st)]] (1 day)
 + Wrap-up and discussion (0.5 day)
 
 For more practical details:
