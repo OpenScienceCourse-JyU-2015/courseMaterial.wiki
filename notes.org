@@ -92,3 +92,34 @@ List of people interested in participating:
 * Misc
 
 - eLife journal
+
+* Announcement email
+
+[2016-10-07 Fri]
+
+(Reviewed and modified by Eric)
+
+Dear students and researchers of the department,
+
+The doctoral programme in Biological and Environmental Science is organising the course "EKOJ118 Introduction to open science" in November 2016. The course aims to expose students and researchers to the ideas and practices of open science. Open science, which encompasses open access publishing, open data and open reproducible research, aims to make scientific research, data and dissemination accessible to society at large. These principles are increasingly being promoted by funding agencies and universities.
+
+Enrollment for the course is currently open: https://korppi.jyu.fi/kotka/r.jsp?course=202565
+(deadline for enrollment: 7th Nov)
+
+Students of the course will be given a running start in the real-life practices of reproducible and open science through:
+(1) One day of introductory lectures about open science, with an emphasis on the resources available in Finland
+(2) A three-day bootcamp with intensive hands-on practicals about good practices in informatics essential for researchers (data handling and management and basic software development - no prior programming skills required)
+(3) One day of various short open science workshops (Open access publishing, ORCID profiles, Open data, Licenses, ...)
+(4) A half-a-day wrap-up session
+
+Please note that it is also possible to enroll only for the bootcamp part of the course depending on seat availability.
+
+Time: 14.-23.11.2016
+Place: University of Jyväskylä
+Credits: 3 ECTS for the whole course (1.5 ECTS if only the bootcamp is attended)
+Teaching language: English
+More information: https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/wiki
+
+Everyone is welcome to participate in the introduction, workshop and wrap-up days. In order to get credit for attending the course registration is required, and priority will be given to students from the doctoral programme in Biological and Environmental Science.
+
+Please note that due to a limited number of seats in the computer room registration is required to attend the bootcamp. 

@@ -1,8 +1,5 @@
 # Welcome to the course wiki!
 
-*(People involved in preparing the course, please visit 
-[[this page|preparation-progress]] to see the progress)*
-
 This course aims at exposing students and young researchers to the ideas and
 practices of reproducible and open science. It will take place at the
 **University of Jyväskylä (Finland)** on **November 14th-22nd**.
@@ -11,6 +8,10 @@ The course will present the **key concepts** of Open Science and will also have
 a **strong practical component** emphasizing how to improve a researcher's
 daily data management and analysis workflow, and will show how some basic good
 practices can facilitate the implementation of openness.
+
+Enrollment is open until the 7th of November (enroll in
+[Korppi](https://korppi.jyu.fi/kotka/r.jsp?course=202565) - if you don't have
+access to Korppi, you can send an email to matthieu.d.bruneaux@jyu.fi).
 
 ## General description of the course
 
