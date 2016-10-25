@@ -29,7 +29,7 @@ it!
 
 ### 14.15-15.30 (parallel workshops)
 
-- **Data management plan: how and where** (Ari Häyrinen)
+- **Data management plan: how and where and why** (Ari Häyrinen)
 - **Data preparation for archiving** (Matti Lassila)
 
 ### 15.30-16.30 (parallel workshops)
