@@ -83,8 +83,10 @@ it!
 *Note: it is recommended to attend to the "IT storage at JYU" workshop before
 this session*
 
-- [Tuuli](https://www.dmptuuli.fi/)
+- Data management plan as a thinking tool
+- Why data citations matter
 - How to choose an appropriate data repository
+- [Tuuli](https://www.dmptuuli.fi/)
 
 ## Data preparation for archiving
 *(Matti Lassila)*
