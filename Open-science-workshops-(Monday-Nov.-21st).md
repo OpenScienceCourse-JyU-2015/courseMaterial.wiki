@@ -29,8 +29,7 @@ it!
 
 ### 14.15-15.30 (parallel workshops)
 
-- **Data management plan: how and where and why** (Ari Häyrinen)
-- **Data preparation for archiving** (Matti Lassila)
+- **Data management plan: how and where and why; Data preparation for archiving ** (Ari Häyrinen)
 
 ### 15.30-16.30 (parallel workshops)
 
@@ -86,14 +85,9 @@ this session*
 - Data management plan as a thinking tool
 - Why data citations matter
 - How to choose an appropriate data repository
+- Data description/metadata
+- Preparing data for archiving
 - [Tuuli](https://www.dmptuuli.fi/)
-
-## Data preparation for archiving
-*(Matti Lassila)*
-
-- Description/metadata
-- Data source, format
-- Tidy data
 
 ## Licenses
 *(Matthieu Bruneaux)*
