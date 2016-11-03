@@ -25,7 +25,7 @@ it!
 ### 12.45-14.15 (parallel workshops)
 
 - **IT storage at JyU** (Miika Nurminen)
-- **Finding, using and citing Open Data** (Konsta Happonen)
+- **Finding, using and citing Open Data** (Eric Le Tortorec)
 
 ### 14.15-15.30 (parallel workshops)
 
@@ -70,7 +70,7 @@ it!
 *(Miika Nurminen)*
 
 ## Finding, using and citing Open Data
-*(Konsta Happonen)*
+*(Eric Le Tortorec)*
 
 - Finding Open Data
 - Using Data repositories

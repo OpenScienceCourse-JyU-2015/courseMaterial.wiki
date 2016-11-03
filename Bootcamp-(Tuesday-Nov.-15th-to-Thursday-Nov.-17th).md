@@ -3,7 +3,7 @@
 (Note: the plan might still change before the course, and the provided links
 are for illustrative purpose only)
 
-- **Day one (Tue Nov 15th):**
+- **Day one (Tue Nov 15th 8:15 - 16:00):**
   - *Introduction to the Unix shell (morning)*
 	+ Bash shell
 	+ Simple task automation
@@ -19,7 +19,7 @@ are for illustrative purpose only)
 	+ Data management with SQL
       ([Data Carpentry lesson](http://www.datacarpentry.org/sql-ecology-lesson/),
 	  [Software Carpentry lesson](http://swcarpentry.github.io/sql-novice-survey/))
-- **Day two (Wed Nov 16th):**
+- **Day two (Wed Nov 16th 8:15 - 16:00):**
   - *Introduction to Python (morning)*
     + Basics of Python
     + Modulable code
@@ -32,7 +32,7 @@ are for illustrative purpose only)
     + Sharing code on GitHub
 	+ [Software Carpentry lesson](http://swcarpentry.github.io/git-novice/),
       [Turku workshop](https://github.com/mdjbru-teaching-material/turku_course/blob/master/course-material/version-control-with-git/intro-git.org)
-- **Day three (Thu Nov 17th):**
+- **Day three (Thu Nov 17th 8:15 - 14:00):**
   **A case study: from data to analysis**
   - *Data processing*
     + Tidying data

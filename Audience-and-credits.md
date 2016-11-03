@@ -11,6 +11,6 @@ Three credits are given for attending to the full course and completing the
 bootcamp assignments. For people attending only the bootcamp, 1.5 credits are
 given.
 
-This is a pass-or-fail course. Pass is granted if a person attend to all the
-lectures and practicals and fulfill the assignments on time.
+This is a pass-or-fail course. Pass is granted if a person attends all 
+lectures and practicals and completes the assignments on time.
 
