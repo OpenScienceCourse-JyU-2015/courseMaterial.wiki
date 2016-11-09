@@ -18,16 +18,17 @@ start putting into practice the principles of reproducible science at
 once. However, this also requires that the students install the required
 software on their laptop **before the course**.
 
-### Softwares needed
+### Software needed
 
 Please install the following software on your laptop before the course if you
 wish to use your personal computer. All required softwares are free or
 open-source softwares.
 
 - Version control: [Git](http://git-scm.com/)
-- Programming language: [Python](https://www.python.org/) (if you don't have
-  Python installed yet on your machine, please install the latest version of
-  Python 3) and [Jupyter](http://jupyter.org/)
+- Programming language: [Python](https://www.python.org/). We will be using Python 
+  3, Jupyter notebooks and a number of Python packages such as Pandas and Numpy. 
+  Please install Anaconda with Python 3.5, which contains all of the mentioned 
+  elements in one package, [here](https://www.continuum.io/downloads)
 - Connection to remote machines:
   [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (for
   Windows users only - for Linux or Mac users, we will use **ssh** which is
