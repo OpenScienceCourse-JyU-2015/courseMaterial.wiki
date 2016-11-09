@@ -1,0 +1,19 @@
+
+| Name                    | University | Registration order |
+|-------------------------+------------+--------------------|
+| Chowdhury Motiur        | JyU (WET)  | NA                 |
+| Sebastiano De Bona      | JyU (ECO)  | NA                 |
+| Kivisaari Kati          | JyU (BIO)  | NA                 |
+| Nieminen Eini           | JyU (BIO)  | NA                 |
+| Peura Maiju             | JyU (BIP)  | NA                 |
+| Poikela Noora           | JyU (BIP)  | NA                 |
+| Poosakkannu Anbu        | JyU (BIO)  | NA                 |
+| Repo Anna               | JyU (BIO)  | NA                 |
+| Trivino De La Cal Maria | JyU (BIO)  | NA                 |
+|-------------------------+------------+--------------------|
+| Le Tortorec Anniina     | Helsinki   | 1                  |
+| Moulatlet Gabriel       | Turku      | 2                  |
+
+Total: 11 students
+
+
