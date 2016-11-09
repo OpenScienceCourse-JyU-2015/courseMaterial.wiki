@@ -30,9 +30,9 @@ it!
 - **IT storage at JyU** (Miika Nurminen, **YAB305**)
 - **Finding, using and citing Open Data** (Eric Le Tortorec, **YAB310**)
 
-### 14.15-15.30 (parallel workshops)
+### 14.15-15.30 (single workshop)
 
-- **Data management plan: how and where and why; Data preparation for archiving** (Ari Häyrinen, **YAB310**)
+- **Data management plan: how and where and why;** (Ari Häyrinen, **YAB310**)
 
 ### 15.30-16.30 (parallel workshops)
 
