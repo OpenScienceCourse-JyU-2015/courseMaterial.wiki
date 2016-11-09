@@ -15,29 +15,29 @@ it!
 
 ### 9.00-10.00 (parallel workshops)
 
-- **Open Access Publishing: Self-archiving & Open Access journals** (Irene Ylönen, YAB305)
-- **Orcid** (Matti Rajahonka, YAB310)
+- **Open Access Publishing: Self-archiving & Open Access journals** (Irene Ylönen, **YAB305**)
+- **Orcid** (Matti Rajahonka, **YAB310**)
 
 ### 10.00-11.30 (single workshop)
 
-- **Hands-on introduction to using CSC's Taito server** (Matthieu Bruneaux, MaD205)
+- **Hands-on introduction to using CSC's Taito server** (Matthieu Bruneaux, **MaD205**)
 (**Note:** access to CSC servers for the course to be confirmed)
 
 ## Afternoon sessions
 
 ### 12.45-14.15 (parallel workshops)
 
-- **IT storage at JyU** (Miika Nurminen, YAB305)
-- **Finding, using and citing Open Data** (Eric Le Tortorec, YAB310)
+- **IT storage at JyU** (Miika Nurminen, **YAB305**)
+- **Finding, using and citing Open Data** (Eric Le Tortorec, **YAB310**)
 
 ### 14.15-15.30 (parallel workshops)
 
-- **Data management plan: how and where and why; Data preparation for archiving** (Ari Häyrinen, YAB310)
+- **Data management plan: how and where and why; Data preparation for archiving** (Ari Häyrinen, **YAB310**)
 
 ### 15.30-16.30 (parallel workshops)
 
-- **Licenses** (Matthieu Bruneaux, YAB305)
-- **Orcid** (Matti Rajahonka, YAB310)
+- **Licenses** (Matthieu Bruneaux, **YAB305**)
+- **Orcid** (Matti Rajahonka, **YAB310**)
 
 # Workshop details
 
