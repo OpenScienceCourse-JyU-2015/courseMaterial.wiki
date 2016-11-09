@@ -3,6 +3,8 @@
 (Note: the plan might still change before the course, and the provided links
 are for illustrative purpose only)
 
+All practicals will take place in Mattilanniemi, room MaD205.
+
 - **Day one (Tue Nov 15th 8:15 - 16:00):**
   - *Introduction to the Unix shell (morning)*
 	+ Bash shell

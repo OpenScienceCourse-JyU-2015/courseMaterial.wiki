@@ -4,6 +4,9 @@ parallel sessions while some are plenary workshops. Relevant material will be
 put online after the workshop sessions so that everyone can have access to all
 the topics.
 
+Except for the workshop about using CSC's Taito server (in MaD205), all
+sessions will take place in Ambiotica building, room YAB305 and YAB310.
+
 **Note:** Participants are strongly encouraged to bring their own laptop if
 they can to participate effectively in the workshops and get the most out of
 it!
@@ -12,29 +15,29 @@ it!
 
 ### 9.00-10.00 (parallel workshops)
 
-- **Open Access Publishing: Self-archiving & Open Access journals** (Irene Ylönen)
-- **Orcid** (Matti Rajahonka)
+- **Open Access Publishing: Self-archiving & Open Access journals** (Irene Ylönen, YAB305)
+- **Orcid** (Matti Rajahonka, YAB310)
 
 ### 10.00-11.30 (single workshop)
 
-- **Hands-on introduction to using CSC's Taito server** (Matthieu Bruneaux)
+- **Hands-on introduction to using CSC's Taito server** (Matthieu Bruneaux, MaD205)
 (**Note:** access to CSC servers for the course to be confirmed)
 
 ## Afternoon sessions
 
 ### 12.45-14.15 (parallel workshops)
 
-- **IT storage at JyU** (Miika Nurminen)
-- **Finding, using and citing Open Data** (Eric Le Tortorec)
+- **IT storage at JyU** (Miika Nurminen, YAB305)
+- **Finding, using and citing Open Data** (Eric Le Tortorec, YAB310)
 
 ### 14.15-15.30 (parallel workshops)
 
-- **Data management plan: how and where and why; Data preparation for archiving** (Ari Häyrinen)
+- **Data management plan: how and where and why; Data preparation for archiving** (Ari Häyrinen, YAB310)
 
 ### 15.30-16.30 (parallel workshops)
 
-- **Licenses** (Matthieu Bruneaux)
-- **Orcid** (Matti Rajahonka)
+- **Licenses** (Matthieu Bruneaux, YAB305)
+- **Orcid** (Matti Rajahonka, YAB310)
 
 # Workshop details
 

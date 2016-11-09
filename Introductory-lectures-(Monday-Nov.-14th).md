@@ -1,3 +1,5 @@
+All lectures will take place in the Ambiotica building, room YAB310.
+
 ### 9.00: Introduction to Open Science (45min)
 *Mikko Mönkkönen*
 
