@@ -1,6 +1,7 @@
 - **Pre-assignment evaluation:** A very short and simple questionnaire to fill
   to get an idea of the knowledge of the audience attending the course. This
-  will be sen by email to the students, but you can also find the form [[  [here]]
+  will be sen by email to the students, but you can also find the form
+  [here](https://github.com/OpenScienceCourse-JyU-2015/courseMaterial/blob/master/resources/pre-assessment.txt)
 - **Your own data:** Think about your data - could you share it at once, as it
   is? What do you have to do before you can share it? In which format? What
   extra-information do you need to attach to it to make it useful to others?
