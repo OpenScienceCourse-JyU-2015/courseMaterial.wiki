@@ -17,7 +17,7 @@ All lectures will take place in the Ambiotica building, room YAB310.
 - The closest cafeterias are Ylistö and Kvarkki restaurants
   ([map](http://www.sonaatti.fi/dl/Sonaatti_kartta.jpg))
 
-### 13.00: Open Science Policies at JyU (30min)
+### 13.00: Principles and implementation of research data management at JyU (30min)
 *Antti Auer*
 
 ### 13.30: JyU Library Services Related to Open Science (45min)
