@@ -1,12 +1,10 @@
-- **pre-assignment evaluation:** A very short and simple questionnaire to fill
-  to get an idea of the knowledge and expectations of the audience attending
-  the course
-- **your own data:** Think about your data - could you share it at once, as it
+- **Pre-assignment evaluation:** A very short and simple questionnaire to fill
+  to get an idea of the knowledge of the audience attending the course. This
+  will be sen by email to the students, but you can also find the form [[  [here]]
+- **Your own data:** Think about your data - could you share it at once, as it
   is? What do you have to do before you can share it? In which format? What
   extra-information do you need to attach to it to make it useful to others?
   Can you share all of it, or are some parts confidential?
-- **to-read list:** material about Open Science (a few papers, cf. Helsinki course)
-- **on the web:** links to Open Science and Research pages (e.g. ATT)
 
 ## Pre-requisites for the practicals (bootcamp)
 
@@ -15,8 +13,10 @@ students can bring their own laptop if they wish to do the practicals on their
 own machine. This has the advantage of leaving the students with a fully set-up
 system on their own computer at the end of the workshop, with which they can
 start putting into practice the principles of reproducible science at
-once. However, this also requires that the students install the required
-software on their laptop **before the course**.
+once. 
+
+However, this also requires that the students install the required software on
+their laptop **before the course**.
 
 ### Software needed
 
