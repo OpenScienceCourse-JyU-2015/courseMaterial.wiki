@@ -20,7 +20,7 @@ The course will have three main parts:
 + [[Introductory lectures|Introductory-lectures-(Monday-Nov.-14th)]] (1 day, in **YAB310**)
 + [[Bootcamp|Bootcamp-(Tuesday-Nov.-15th-to-Thursday-Nov.-17th)]] (3 days, in **MaD205**)
 + [[Open Science workshops|Open-science-workshops-(Monday-Nov.-21st)]] (1 day, in **YAB305**, **YAB310** and **MaD205**)
-+ Wrap-up and discussion (0.5 day, in **YAB310**)
++ [[Wrap-up and discussion|Wrap--up-day-(Tuesday-Nov.-22nd)]] (0.5 day, in **YAB310**)
 
 For more practical details:
 

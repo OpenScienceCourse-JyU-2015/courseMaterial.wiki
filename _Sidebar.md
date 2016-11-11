@@ -10,6 +10,7 @@
   + [[Introductory lectures|Introductory-lectures-(Monday-Nov.-14th)]]
   + [[Bootcamp|Bootcamp-(Tuesday-Nov.-15th-to-Thursday-Nov.-17th)]]
   + [[Open Science workshops|Open-science-workshops-(Monday-Nov.-21st)]]
+  + [[Wrap-up day|Wrap--up-day-(Tuesday-Nov.-22nd)]]
 - **Practical details**
   + [[Aims of the course|Aims-of-the-course]]
   + [[Audience and credits|Audience-and-credits]]
