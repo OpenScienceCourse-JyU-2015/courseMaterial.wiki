@@ -32,7 +32,7 @@ it!
 
 ### 14.15-15.30 (single workshop)
 
-- **Data management plan: how and where and why;** (Ari Häyrinen, **YAB310**)
+- **Data management plan: how and where and why;** (Ari Häyrinen, **YAA204**)
 
 ### 15.30-16.30 (parallel workshops)
 
