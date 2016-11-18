@@ -27,7 +27,7 @@ it!
 
 ### 12.45-14.15 (parallel workshops)
 
-- **Data storage and IT services for research at JyU** (Miika Nurminen, **YAB305**)
+- **Data storage and IT services for research at JyU** (Miika Nurminen and Jarkko Laitinen, **YAB305**)
 - **Finding, using and citing Open Data** (Eric Le Tortorec, **YAB310**)
 
 ### 14.15-15.30 (single workshop)
@@ -70,7 +70,7 @@ it!
 - Job management
 
 ## Data storage and IT services for research at JYU
-*(Miika Nurminen)*
+*(Miika Nurminen and Jarkko Laitinen)*
 
 - IT infrastructure for research
 - Storage services
