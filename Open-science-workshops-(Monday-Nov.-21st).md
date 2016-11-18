@@ -1,43 +1,41 @@
+Six different workshops are proposed. Workshop materials will be made available
+online after the workshop sessions.
 
-Eigth different workshops will be proposed. Some workshops will take place in
-parallel sessions while some are plenary workshops. Relevant material will be
-put online after the workshop sessions so that everyone can have access to all
-the topics.
+Participants are **strongly encouraged to bring their own laptop if they can**
+to participate effectively in the workshops and get the most out of it!
 
-Except for the workshop about using CSC's Taito server (in MaD205), all
-sessions will take place in Ambiotica building, room YAB305 and YAB310.
-
-**Note:** Participants are strongly encouraged to bring their own laptop if
-they can to participate effectively in the workshops and get the most out of
-it!
+Most sessions will take place in **Ambiotica** building, room **YAB305**. The
+data management plan workshop (14.15-15.30) will take place in room **YAA204**
+(computer room with 10 computers plus seats for people bringing their own
+laptop), to ensure that everyone can access DMPtuuli during this session.
 
 ## Morning sessions
 
-### 9.00-10.00 (parallel workshops)
+### 9.00-10.00: Open Access Publishing: Self-archiving & Open Access journals
 
-- **Open Access Publishing: Self-archiving & Open Access journals** (Irene Ylönen, **YAB305**)
-- **Orcid** (Matti Rajahonka, **YAB310**)
+Irene Ylönen **(YAB305)**
 
-### 10.00-11.30 (single workshop)
+### 10.00-11.00: Orcid
 
-- **Hands-on introduction to using CSC's Taito server** (Matthieu Bruneaux, **MaD205**)
-(**Note:** access to CSC servers for the course to be confirmed)
+Matti Rajahonka **(YAB305)**
+
+### 11.00-12.00: Finding, using and citing Open Data
+
+Eric Le Tortorec **(YAB305)**
 
 ## Afternoon sessions
 
-### 12.45-14.15 (parallel workshops)
+### 13.15-14.15: Data storage and IT services for research at JyU
 
-- **Data storage and IT services for research at JyU** (Miika Nurminen and Jarkko Laitinen, **YAB305**)
-- **Finding, using and citing Open Data** (Eric Le Tortorec, **YAB310**)
+Miika Nurminen and Jarkko Laitinen **(YAB305)**
 
-### 14.15-15.30 (single workshop)
+### 14.15-15.30: Data management plan: how and where and why
 
-- **Data management plan: how and where and why;** (Ari Häyrinen, **YAA204**)
+Ari Häyrinen **(YAA204)**
 
-### 15.30-16.30 (parallel workshops)
+### 15.30-16.30: Licenses
 
-- **Licenses** (Matthieu Bruneaux, **YAB305**)
-- **Orcid** (Matti Rajahonka, **YAB310**)
+Matthieu Bruneaux **(YAB305)**
 
 # Workshop details
 
@@ -59,15 +57,12 @@ it!
 - Create your own account
 - How to update your publication list
 
-## Hands-on introduction to using CSC's Taito server
-*(Matthieu Bruneaux)*
+## Finding, using and citing Open Data
+*(Eric Le Tortorec)*
 
-(*Note:* to be confirmed)
-
-- Logging to CSC Taito server
-- Moving data to and from the server
-- Preparing and submitting a job
-- Job management
+- Finding Open Data
+- Using Data repositories
+- Data citation practices
 
 ## Data storage and IT services for research at JYU
 *(Miika Nurminen and Jarkko Laitinen)*
@@ -78,18 +73,8 @@ it!
 - Dataverse
 - Future directions
 
-## Finding, using and citing Open Data
-*(Eric Le Tortorec)*
-
-- Finding Open Data
-- Using Data repositories
-- Data citation practices
-
 ## Data management plan: how to make it and where to archive the data
 *(Ari Häyrinen)*
-
-*Note: it is recommended to attend to the "IT storage at JYU" workshop before
-this session*
 
 - Data management plan as a thinking tool
 - Why data citations matter
