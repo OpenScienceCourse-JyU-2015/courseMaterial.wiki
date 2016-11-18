@@ -4,7 +4,7 @@ All lectures will take place in the Ambiotica building, room YAB310.
 *Eric Le Tortorec*  
 Link to video: https://moniviestin.jyu.fi/ohjelmat/science/bioenv/open-science-course-jy-2016/opening-open-science-course
 
-### 9.00: Introduction to Open Science (45min)
+### 9.00: Introduction to Open Science (40min)
 *Mikko Mönkkönen*  
 Link to video: https://moniviestin.jyu.fi/ohjelmat/science/bioenv/open-science-course-jy-2016/introduction-to-open-science
 
