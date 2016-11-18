@@ -1,8 +1,8 @@
 Six different workshops are proposed. Workshop materials will be made available
 online after the workshop sessions.
 
-Participants are *strongly encouraged to bring their own laptop if they can* to
-participate effectively in the workshops and get the most out of it!
+Participants are **strongly encouraged to bring their own laptop if they can**
+to participate effectively in the workshops and get the most out of it!
 
 Most sessions will take place in **Ambiotica** building, room **YAB305**. The
 data management plan workshop (14.15-15.30) will take place in room **YAA204**
@@ -11,33 +11,31 @@ laptop), to ensure that everyone can access DMPtuuli during this session.
 
 ## Morning sessions
 
-### 9.00-10.00 (**YAB305**)
+### 9.00-10.00: Open Access Publishing: Self-archiving & Open Access journals
 
-- **Open Access Publishing: Self-archiving & Open Access journals** (Irene
-  Ylönen)
+Irene Ylönen **(YAB305)**
 
-### 10.00-11.00 (**YAB305**)
+### 10.00-11.00: Orcid
 
-- **Orcid** (Matti Rajahonka)
+Matti Rajahonka **(YAB305)**
 
-### 11.00-12.00 (**YAB305**)
+### 11.00-12.00: Finding, using and citing Open Data
 
-- **Finding, using and citing Open Data** (Eric Le Tortorec)
+Eric Le Tortorec **(YAB305)**
 
 ## Afternoon sessions
 
-### 13.15-14.15 (**YAB305**)
+### 13.15-14.15: Data storage and IT services for research at JyU
 
-- **Data storage and IT services for research at JyU** (Miika Nurminen and
-  Jarkko Laitinen)
+Miika Nurminen and Jarkko Laitinen **(YAB305)**
 
-### 14.15-15.30 (**YAA204**)
+### 14.15-15.30: Data management plan: how and where and why
 
-- **Data management plan: how and where and why** (Ari Häyrinen)
+Ari Häyrinen **(YAA204)**
 
-### 15.30-16.30 (**YAB305**)
+### 15.30-16.30: Licenses
 
-- **Licenses** (Matthieu Bruneaux)
+Matthieu Bruneaux **(YAB305)**
 
 # Workshop details
 
