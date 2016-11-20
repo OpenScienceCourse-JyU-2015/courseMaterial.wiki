@@ -28,6 +28,8 @@ Disclaimer: we are not lawyers ourselves (would be nice to find one though...)
 - Cf. [[http://www.sherpa.ac.uk/romeo/index.php][Romeo]] and [[http://www.sherpa.ac.uk/juliet/index.php][Juliet]] services for license requirements by publishers and
   funders
 
+- sherpa: http://www.sherpa.ac.uk/
+
 - Presentation from Peter Hänninen, "Explore licenses for open data" ([[http://wiki.helsinki.fi/display/OAViikko/Open+Science+Workshop+20.10.2015+Workshops#WorkshopD2][link]])
   from the Open Science Workshop organised by the University of Helsinki in
   2015
@@ -36,9 +38,11 @@ Disclaimer: we are not lawyers ourselves (would be nice to find one though...)
 
 - Link from openscience.fi: http://openscience.fi/sharing-and-publishing-data
 
+- Image a situation: download >1000 genomes from NCBI, cC-BY attribution?
+
 * Konsta's email
 
-Scientists often have no idea on what licencing data means, or what
+"Scientists often have no idea on what licencing data means, or what
 restrictions might burden the use of data not explicitly released into the
 public domain. Current best practice in data licencing is to use CC0 licences
 or equivalent to waive all copyright. That way data can be used and shared by
@@ -59,7 +63,27 @@ the authors and ask.
 
 Neighbouring rights and licences that demand attribution, sharing alike or uses
 for only noncommercial purposes (CC-BY(-SA-NC)) complicate combining data from
-different sources into new datasets.
+different sources into new datasets."
+
+- related links:
+  + Finnishs social science data archive:
+    http://www.fsd.uta.fi/aineistonhallinta/en/copyright-and-agreements.html
+    (details about data not being protected by copyright laws, but software
+    being)
+  + general about Open Science:
+    http://www.aka.fi/en/funding/responsible-research/open-science/
+  + google "open science copyright"
+  + PDF "when copyright law and science collide" (Minnesto Law Research)
+  + http://www.euroscientist.com/science-2-0/
+  + European Commission proposed "a mandatory exception for research in the EU
+    copyright legislation":
+    http://ec.europa.eu/research/index.cfm?pg=newsalert&year=2015&na=na-091215
+  + Wikipedia page about Open Research:
+    https://en.wikipedia.org/wiki/Open_research
+  + Open Science Framework: copyright versus data science
+    (https://osf.io/peufz/)
+  + Foster Open Science: copyright and text mining
+    https://www.fosteropenscience.eu/content/copyright-exception-text-and-data-mining-0
 
 * Research parasites
 
@@ -71,13 +95,8 @@ different sources into new datasets.
 
 ** YouTube videos
 
-- Pycon 2016 about licenses: [[https://www.youtube.com/watch?v=H_X9TK_VJak][video]]
-- Talk by Felix Crux at the PyCon 2016, "What you need to know about free and
-  open source software licensing" ([[https://www.youtube.com/watch?v=9kGrKBOytYM][video]])
-
-- https://www.youtube.com/watch?v=pKYumZ_BkbM
-- https://www.youtube.com/watch?v=SUt3wT43AeM
-- https://www.youtube.com/watch?v=Qthor07loHM
+- Felix Crux at PyCon 2016, [[https://www.youtube.com/watch?v=9kGrKBOytYM]["What you need to know about free and open source
+  software licensing"]]
 
 * To do
 
