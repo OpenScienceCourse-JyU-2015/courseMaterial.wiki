@@ -1,0 +1,86 @@
+#+TITLE: A primer about licenses
+
+Localize it for research in Finland, but also on a more global scale
+
+Disclaimer: we are not lawyers ourselves (would be nice to find one though...)
+
+1) What are intellectual property rights?
+2) What are licenses?
+3) How to use licenses?
+
+- Intellectual property rights
+  + Differences between countries?
+  + Why should I care?
+- What is a license?
+- Examples of available licenses (CC, ODbL, ...)
+  + Different licenses for data, software, articles?
+  + Licenses commonly used by publishers/data repository/preprint servers
+- What is being licensed? (database, content, software, ...)
+- What is important to take into consideration (promote use / attribution /
+  control / commercial use / relation to funding bodies)?
+- How to choose a license?
+  + Examples from real-life: articles, data sets, softwares
+
+- Change in license for code contributed to larger projects? E.g. Biopython,
+  and how they could or could not change their license without asking to every
+  contributor about it.
+
+- Cf. [[http://www.sherpa.ac.uk/romeo/index.php][Romeo]] and [[http://www.sherpa.ac.uk/juliet/index.php][Juliet]] services for license requirements by publishers and
+  funders
+
+- Presentation from Peter Hänninen, "Explore licenses for open data" ([[http://wiki.helsinki.fi/display/OAViikko/Open+Science+Workshop+20.10.2015+Workshops#WorkshopD2][link]])
+  from the Open Science Workshop organised by the University of Helsinki in
+  2015
+
+- Interesting link: http://ecologybits.com/index.php/2016/10/19/making-science-products-open-an-informal-guide-to-copyright-and-licensing/
+
+- Link from openscience.fi: http://openscience.fi/sharing-and-publishing-data
+
+* Konsta's email
+
+Scientists often have no idea on what licencing data means, or what
+restrictions might burden the use of data not explicitly released into the
+public domain. Current best practice in data licencing is to use CC0 licences
+or equivalent to waive all copyright. That way data can be used and shared by
+anyone for any purpose.
+
+When data are not in the public domain, things get complicated. The legal
+status of data depends on the country. In Finland most empirical datasets are
+not considered "creations" of their authors, and the data themselves are not
+protected by copyright. The dataset might still be protected by related rights,
+that relate to the form of curated data and might limit the reuse of data.
+
+In these cases it's important to remember that copyright infringement is a
+complainant offence. If you use the data in a way that the data authors would
+approve of, no crime or offence will have been committed. Authors often give
+(and should give) explicit statements on how they wish their data to be
+used. If a statement can't be found, in ost cases it's still feasible to email
+the authors and ask.
+
+Neighbouring rights and licences that demand attribution, sharing alike or uses
+for only noncommercial purposes (CC-BY(-SA-NC)) complicate combining data from
+different sources into new datasets.
+
+* Research parasites
+
+- Cf. editorial from the New England Journal of Medicine, data sharing
+  editorial from Jan. 2016
+- Link with copyright debate, FSF movements and such
+
+* Resources
+
+** YouTube videos
+
+- Pycon 2016 about licenses: [[https://www.youtube.com/watch?v=H_X9TK_VJak][video]]
+- Talk by Felix Crux at the PyCon 2016, "What you need to know about free and
+  open source software licensing" ([[https://www.youtube.com/watch?v=9kGrKBOytYM][video]])
+
+- https://www.youtube.com/watch?v=pKYumZ_BkbM
+- https://www.youtube.com/watch?v=SUt3wT43AeM
+- https://www.youtube.com/watch?v=Qthor07loHM
+
+* To do
+
+- Read about CC, Lawrence Lessig, Open Data commons
+- BSD/MIT licenses
+- check licenses for common softwares (R, Python, ...) and db (NCBI, ...)
