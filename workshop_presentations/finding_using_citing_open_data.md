@@ -9,11 +9,12 @@ Why open data?
 
 Some good tips about why and how to make your data openly accessible: [Nine simple ways to make it easier to (re)use your data](http://ojs.library.queensu.ca/index.php/IEE/article/view/4608)
 
-Metadata (or lack of!)http://rs.tdwg.org/dwc/index.htm
-
 The FAIR principles ([The FAIR Guiding Principles for scientific data management and stewardship](http://www.nature.com/articles/sdata201618)):
-* ALL research objects should be Findable, Accessible, Interoperable and Reusable
-..."to open globally-scoped repositories such as Dataverse7, FigShare (http://figshare.com), Dryad8, Mendeley Data (https://data.mendeley.com/), Zenodo (http://zenodo.org/), DataHub (http://datahub.io), DANS (http://www.dans.knaw.nl/), and EUDat9."
+* ALL research objects should be:
+* Findable
+* Accessible
+* Interoperable
+* Reusable
 
 ---
 
@@ -129,7 +130,7 @@ Let's have a look at the data: http://doi.org/10.5281/zenodo.163765
 
 Esther Duflo; Rohini Pande, 2006, "Dams, Poverty, Public Goods and Malaria Incidence in India", Murray Research Archive, V2, http://hdl.handle.net/1902.1/IOJHHXOOLZ UNF:5:obNHHq1gtV400a4T+Xrp9g== 
 
-Here, we have:
+Let's have a look at the citation:
 * The name etc. of the publication
 * The data archive name
 * The version of the data
@@ -139,5 +140,10 @@ Here, we have:
 	* Data changes will change the UNF
 	* Location or data format changes will not change the UNF
 	* Compare this with a cryptographic hash that will change if the data format changes
+	
+* Licensed under a CC 0 license. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission
+* No DOI, but a different permanent ID is provided
+* Good metadata
+* No code available
 	
 ---
