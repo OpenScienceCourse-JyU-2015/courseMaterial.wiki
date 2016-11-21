@@ -1,0 +1,543 @@
+#+TITLE: A primer about licenses
+#+AUTHOR: Matthieu Bruneaux
+#+DATE: 2016-11-21
+
+* Introduction
+
+** Plan
+
+*** What we'll talk about                                         :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+
+- Intellectual property
+- A quick tour of licenses
+- Recommendations for Open Science
+
+*** Disclaimer                                                    :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- I am not a lawyer!
+- Those notes represent my understanding of licenses, mostly based on searching
+  other people's material on the Internet
+
+* Intellectual property rights
+
+** Intellectual property: what is it?
+
+*** What is intellectual property?                                :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- *creations of the mind* that are *monopolized* by *owners* designated by
+  *law*
+
+*** What does intellectual property include?                      :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <2->
+:END:
+- copyrights
+- patents
+- trademarks
+
+** Intellectual property: three main components
+
+*** Copyrights                                                    :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <2->
+:END:
+- "Appears" *automatically* when *creative work* is done
+- Does not need to be registered
+- Limited in time
+
+*** Patents                                                       :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <3->
+:END:
+- To protect *inventions* (software?)
+- Needs to be registered
+- Limited in time
+
+*** Trademarks                                                    :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <4->
+:END:
+- To protect *brand names*, *logos*, reputation
+- Kind of needs to be registered
+- Limited in time
+
+** Intellectual property: why do we care (as researchers)?
+
+*** Things created in research                                    :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <2->
+:END:
+- Scientific writings (articles, blog posts, ...)
+- Data
+- Software
+- Other media (photos, videos, audio, ...)
+
+*** Why do we need licences?                                      :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <3->
+:END:
+- To *tell* what other people can do with our work:
+  + To *allow* people to use our work (no license > strictest copyright
+    retained)
+  + To *control* how our work is used (commercial use? attribution?)
+- http://choosealicense.com/
+
+* Available licenses
+
+** Licenses tour: Creative Commons
+
+***                                                                 :BMCOL:
+:PROPERTIES:
+:BEAMER_col: 0.7
+:END:
+
+**** creativecommons.org                                            :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <2->
+:END:
+- Initiated by Lawrence Lessig
+- Allows to distribute a work with various levels of flexibility
+- "We recommend against using Creative Commons licenses for software."
+
+**** Different flavours                                             :B_block:
+:PROPERTIES:
+:BEAMER_act: <3->
+:END:
+- CC0: public domain
+- Attribution (CC-BY)
+- Share alike (CC-BY-SA)
+- No derivatives (CC-BY-ND)
+- Non-commercial (CC-BY-NC)
+
+***                                                                 :BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.25
+:END:
+
+#+BEGIN_CENTER
+file:images/Lessig.png
+#+END_CENTER
+
+#+BEGIN_CENTER
+file:images/CC.png
+#+END_CENTER
+
+** Licenses tour: Creative Commons
+
+***                                                                 :BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.45
+:END:
+
+#+BEGIN_CENTER
+file:images/Creative_commons_license_spectrum.png
+#+END_CENTER
+
+** Licenses tour: open source software
+
+*** Licenses for code                                       :B_block:BMCOL:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_col: 0.7
+:END:
+
+- Code: include a *warranty disclaimer* in the license!
+- For open source code: https://opensource.org/licenses
+
+***                                                                 :BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.25
+:END:
+#+BEGIN_CENTER
+file:images/Opensource.png
+#+END_CENTER
+
+*** Permissive licenses                                           :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <2->
+:END:
+
+- Guarantees freedoms to use, modify and redistribute software
+- *Allows proprietary derivative works*
+
+*** Copy-left licenses                                            :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <3->
+:END:
+
+- Guarantees freedoms to use, modify and redistribute software
+- *Modified versions of software must use the same license*
+
+** Licenses tour: permissive licenses
+
+*** MIT license                                                   :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+
+- Preserves copyright and license notices
+- Commercial use, distribution and modification allowed
+- Warranty disclaimer
+- One of the most popular open-source software license
+
+*** BSD license                                                   :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+
+- Very similar to MIT license
+- Includes a *non-endorsement* clause (contributors names cannot be used to
+  endorse derived work without permission)
+
+** Licenses tour: copyleft licenses
+
+*** GPL3                                                    :B_block:BMCOL:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_col: 0.6
+:END:
+- GNU General Public License, originated by Richard Stallman
+- Commercial use, distribution and modification allowed
+- Warranty disclaimer
+- Source disclosed
+- *Derived works must be released under the same license*
+
+***                                                                 :BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.35
+:END:
+#+BEGIN_CENTER
+file:images/Richard_Stallman_2005.jpg
+#+END_CENTER
+
+* Some examples
+
+** Some examples: softwares
+
+*** R                                                             :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <2->
+:END:
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_col: 0.15
+:BEAMER_act: <2->
+:END:
+file:images/Rlogo.png
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.8
+:BEAMER_act: <2->
+:END:      
+- R is GPL2
+- Packages can have different licenses (mostly, if not all, open source
+  licenses)
+
+*** Python                                                        :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <3->
+:END:
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_col: 0.15
+:BEAMER_act: <3->
+:END:
+file:images/python-logo.png
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.8
+:BEAMER_act: <3->
+:END:
+- Under the Python Software Foundation license
+- BSD-style, compatible with the GPL, but not copyleft itself.
+
+*** MATLAB                                                          :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <4->
+:BEAMER_env: block
+:END:
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_col: 0.15
+:BEAMER_act: <4->
+:END:
+file:images/Matlab_Logo.png
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.8
+:BEAMER_act: <4->
+:END:      
+- Proprietary software
+
+** Some examples: data
+
+*** Data from Duplouy et al. 2013 (Dryad)                           :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+-  Duplouy A, Ikonen S, Hanski I (2013) Life history of the Glanville
+   fritillary butterfly in fragmented versus continuous landscapes. Ecology and
+   Evolution http://dx.doi.org/10.5061/dryad.2v3p5
+- CC0
+
+*** LTER network (Long Term Ecological Research)                  :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <2->
+:END:
+- Most data released to the public under a general data use agreement
+- In this agreement: restricted to not-for-profit use
+
+** Some examples: data
+
+*** GenBank                                                       :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- Unclear: "NCBI places no restrictions on the use or distribution of the
+  GenBank data. However, *some submitters may claim patent, copyright, or other
+  intellectual property rights* in all or a portion of the data they have
+  submitted. NCBI is not in a position to assess the validity of such claims,
+  and therefore cannot provide comment or unrestricted permission concerning
+  the use, copying, or distribution of the information contained in GenBank."
+
+* Recommendation for real-life science
+
+** Recommendations for research
+
+*** Who has the intellectual property rights?                     :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+
+- In general, the author of the work
+- But can be transferred to Uni (e.g. collaborative project with external
+  funding) or to customer (e.g. commissioned work)
+- When in doubt, check!
+
+*** In Finland                                                      :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+
+- [[https://www.jyu.fi/yliopistopalvelut/research-and-innovation/legal-services/intellectual-property-rights][JyU: about intellectual property rights]]
+- [[http://www.aka.fi/en/funding/how-to-apply/application-guidelines/ipr-issues/][Academy of Finland: handbook of IPR]]
+- Most empirical datasets are not protected by copyright (not "creations")
+- A curated dataset might still be protected by copyright
+
+** Different licenses for different objects
+
+*** Data                                                          :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- Make it open and easy to reuse: *CC0*
+- Using CC-BY makes it less convenient to use
+- Large, expensive datasets: when to release?
+- Caution if it contains human data (e.g. medical data)
+
+*** Code                                                          :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- *Avoid* Creative Commons
+- Good permissive license: *MIT license*
+- If you want copyleft: *GPL* (but do you want it?)
+- Try to use GPL-compatible licenses
+
+** Different licenses for different objects
+
+*** Papers                                                        :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- You retain the copyright of your manuscript
+- Publisher has the copyright to the typesetted form of it
+- CC-BY license
+- Also for blog posts, ...
+
+*** Other content: pictures, videos, ...                          :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- CC-BY can be a good option
+- CC-BY-NC is you are worried people might use them commercially
+
+** Resources
+
+Here be a list of useful links!
+
+* Notes :noexport:
+
+Localize it for research in Finland, but also on a more global scale
+
+JyU:
+- https://www.jyu.fi/yliopistopalvelut/research-and-innovation/legal-services
+- https://www.jyu.fi/yliopistopalvelut/research-and-innovation/legal-services/intellectual-property-rights
+
+
+- Intellectual property rights
+  + Differences between countries?
+  + Why should I care?
+- What is a license?
+- Examples of available licenses (CC, ODbL, ...)
+  + Different licenses for data, software, articles?
+  + Licenses commonly used by publishers/data repository/preprint servers
+- What is being licensed? (database, content, software, ...)
+- What is important to take into consideration (promote use / attribution /
+  control / commercial use / relation to funding bodies)?
+- How to choose a license?
+  + Examples from real-life: articles, data sets, softwares
+
+- Change in license for code contributed to larger projects? E.g. Biopython,
+  and how they could or could not change their license without asking to every
+  contributor about it.
+
+- copyright: me or my employer/university?
+
+- academy finland and IPR:
+  + http://www2.aka.fi/en-GB/Mobility/Research-Policy/Intellectual-property-rights/
+  + http://www.aka.fi/en/funding/responsible-research/ipr/
+  + http://www.aka.fi/en/funding/how-to-apply/application-guidelines/ipr-issues/
+
+- choosealicense.com
+
+- when in doubt about reuse: ask to the original authors!
+
+- if don't do anything: retain the strictest copyright (depends on country?)
+
+- work from academia/data: not under copyright? depends on country?
+
+- Margaret Kosmala:
+  - written things (papers, blog posts): not open license, retains copyright
+  - photos, videos, audio: CC-BY (or CC-BY-NC)
+  - data: fully open, no restrictions
+  - code: specific use-case, CC-BY; general (e.g. R package), GPL-compatible
+    (e.g. MIT)
+
+- Cf. [[http://www.sherpa.ac.uk/romeo/index.php][Romeo]] and [[http://www.sherpa.ac.uk/juliet/index.php][Juliet]] services for license requirements by publishers and
+  funders
+
+- sherpa: http://www.sherpa.ac.uk/
+
+- Presentation from Peter Hänninen, "Explore licenses for open data" ([[http://wiki.helsinki.fi/display/OAViikko/Open+Science+Workshop+20.10.2015+Workshops#WorkshopD2][link]])
+  from the Open Science Workshop organised by the University of Helsinki in
+  2015
+
+- Interesting link: http://ecologybits.com/index.php/2016/10/19/making-science-products-open-an-informal-guide-to-copyright-and-licensing/
+
+- Link from openscience.fi: http://openscience.fi/sharing-and-publishing-data
+
+- Image a situation: download >1000 genomes from NCBI, cC-BY attribution?
+
+** Konsta's email
+
+"Scientists often have no idea on what licencing data means, or what
+restrictions might burden the use of data not explicitly released into the
+public domain. Current best practice in data licencing is to use CC0 licences
+or equivalent to waive all copyright. That way data can be used and shared by
+anyone for any purpose.
+
+When data are not in the public domain, things get complicated. The legal
+status of data depends on the country. In Finland most empirical datasets are
+not considered "creations" of their authors, and the data themselves are not
+protected by copyright. The dataset might still be protected by related rights,
+that relate to the form of curated data and might limit the reuse of data.
+
+In these cases it's important to remember that copyright infringement is a
+complainant offence. If you use the data in a way that the data authors would
+approve of, no crime or offence will have been committed. Authors often give
+(and should give) explicit statements on how they wish their data to be
+used. If a statement can't be found, in ost cases it's still feasible to email
+the authors and ask.
+
+Neighbouring rights and licences that demand attribution, sharing alike or uses
+for only noncommercial purposes (CC-BY(-SA-NC)) complicate combining data from
+different sources into new datasets."
+
+- related links:
+  + Finnishs social science data archive:
+    http://www.fsd.uta.fi/aineistonhallinta/en/copyright-and-agreements.html
+    (details about data not being protected by copyright laws, but software
+    being)
+  + general about Open Science:
+    http://www.aka.fi/en/funding/responsible-research/open-science/
+  + google "open science copyright"
+  + PDF "when copyright law and science collide" (Minnesto Law Research)
+  + http://www.euroscientist.com/science-2-0/
+  + European Commission proposed "a mandatory exception for research in the EU
+    copyright legislation":
+    http://ec.europa.eu/research/index.cfm?pg=newsalert&year=2015&na=na-091215
+  + Wikipedia page about Open Research:
+    https://en.wikipedia.org/wiki/Open_research
+  + Open Science Framework: copyright versus data science
+    (https://osf.io/peufz/)
+  + Foster Open Science: copyright and text mining
+    https://www.fosteropenscience.eu/content/copyright-exception-text-and-data-mining-0
+
+** Research parasites
+
+- Cf. editorial from the New England Journal of Medicine, data sharing
+  editorial from Jan. 2016
+- Link with copyright debate, FSF movements and such
+
+** Resources
+
+*** YouTube videos
+
+- Felix Crux at PyCon 2016, [[https://www.youtube.com/watch?v=9kGrKBOytYM]["What you need to know about free and open source
+  software licensing"]]
+
+** To do
+
+- Read about CC, Lawrence Lessig, Open Data commons
+- BSD/MIT licenses
+- check licenses for common softwares (R, Python, ...) and db (NCBI, ...)
+
+* Org config                                                       :noexport:
+
+#+OPTIONS: H:2 toc:nil
+#+STARTUP: beamer
+#+LaTeX_CLASS: beamer
+#+LaTeX_CLASS_OPTIONS: [big]
+#+LaTeX_HEADER: \usepackage{lmodern}
+#+LaTeX_HEADER: \usetheme{Boadilla}
+#+latex_header: \usecolortheme{whale}
+#+LaTeX_HEADER: \setbeamertemplate{footline}{}
+#+LaTeX_HEADER: \setbeamertemplate{navigation symbols}{}
+#+LaTeX_HEADER: \setbeamertemplate{itemize items}[default]
+#+LaTeX_HEADER: \setbeamertemplate{enumerate items}[circle]
+#+LaTeX_HEADER: \setbeamertemplate{alert}{\textbf}
+# http://tex.stackexchange.com/questions/171705/changing-your-bullet-points-in-beamer-block-maybe-boadilla
+# http://tex.stackexchange.com/questions/68347/different-styles-of-bullets-of-enumerate
+# http://tex.stackexchange.com/questions/66995/modify-footer-of-slides
+# http://askubuntu.com/questions/98664/how-can-i-get-smooth-fonts-in-lyx
+# http://orgmode.org/worg/exporters/beamer/tutorial.html
+# http://orgmode.org/manual/Beamer-export.html
+# https://lists.gnu.org/archive/html/emacs-orgmode/2008-07/msg00163.html
