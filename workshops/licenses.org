@@ -334,6 +334,7 @@ file:images/Matlab_Logo.png
 *** Who has the intellectual property rights?                     :B_block:
 :PROPERTIES:
 :BEAMER_env: block
+:BEAMER_act: <2->
 :END:
 
 - In general, the author of the work
@@ -344,6 +345,7 @@ file:images/Matlab_Logo.png
 *** In Finland                                                      :B_block:
 :PROPERTIES:
 :BEAMER_env: block
+:BEAMER_act: <3->
 :END:
 
 - [[https://www.jyu.fi/yliopistopalvelut/research-and-innovation/legal-services/intellectual-property-rights][JyU: about intellectual property rights]]
@@ -356,6 +358,7 @@ file:images/Matlab_Logo.png
 *** Data                                                          :B_block:
 :PROPERTIES:
 :BEAMER_env: block
+:BEAMER_act: <2->
 :END:
 - Make it open and easy to reuse: *CC0*
 - Using CC-BY makes it less convenient to use
@@ -365,6 +368,7 @@ file:images/Matlab_Logo.png
 *** Code                                                          :B_block:
 :PROPERTIES:
 :BEAMER_env: block
+:BEAMER_act: <3->
 :END:
 - *Avoid* Creative Commons
 - Good permissive license: *MIT license*
@@ -376,6 +380,7 @@ file:images/Matlab_Logo.png
 *** Papers                                                        :B_block:
 :PROPERTIES:
 :BEAMER_env: block
+:BEAMER_act: <2->
 :END:
 - You retain the copyright of your manuscript
 - Publisher has the copyright to the typesetted form of it
@@ -385,6 +390,7 @@ file:images/Matlab_Logo.png
 *** Other content: pictures, videos, ...                          :B_block:
 :PROPERTIES:
 :BEAMER_env: block
+:BEAMER_act: <3->
 :END:
 - CC-BY can be a good option
 - CC-BY-NC is you are worried people might use them commercially
