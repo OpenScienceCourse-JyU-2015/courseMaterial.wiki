@@ -111,6 +111,7 @@
 :END:
 - Initiated by Lawrence Lessig
 - Allows to distribute a work with various levels of flexibility
+- "We recommend against using Creative Commons licenses for software."
 
 **** Different flavours                                             :B_block:
 :PROPERTIES:
@@ -229,23 +230,168 @@ file:images/Opensource.png
 file:images/Richard_Stallman_2005.jpg
 #+END_CENTER
 
+* Some examples
+
+** Some examples: softwares
+
+*** R                                                             :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <2->
+:END:
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_col: 0.15
+:BEAMER_act: <2->
+:END:
+file:images/Rlogo.png
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.8
+:BEAMER_act: <2->
+:END:      
+- R is GPL2
+- Packages can have different licenses (mostly, if not all, open source
+  licenses)
+
+*** Python                                                        :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <3->
+:END:
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_col: 0.15
+:BEAMER_act: <3->
+:END:
+file:images/python-logo.png
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.8
+:BEAMER_act: <3->
+:END:
+- Under the Python Software Foundation license
+- BSD-style, compatible with the GPL, but not copyleft itself.
+
+*** MATLAB                                                          :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <4->
+:BEAMER_env: block
+:END:
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_col: 0.15
+:BEAMER_act: <4->
+:END:
+file:images/Matlab_Logo.png
+****                                                      :B_column:BMCOL:
+:PROPERTIES:
+:BEAMER_env: column
+:BEAMER_col: 0.8
+:BEAMER_act: <4->
+:END:      
+- Proprietary software
+
+** Some examples: data
+
+*** Data from Duplouy et al. 2013 (Dryad)                           :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+-  Duplouy A, Ikonen S, Hanski I (2013) Life history of the Glanville
+   fritillary butterfly in fragmented versus continuous landscapes. Ecology and
+   Evolution http://dx.doi.org/10.5061/dryad.2v3p5
+- CC0
+
+*** LTER network (Long Term Ecological Research)                  :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:BEAMER_act: <2->
+:END:
+- Most data released to the public under a general data use agreement
+- In this agreement: restricted to not-for-profit use
+
+** Some examples: data
+
+*** GenBank                                                       :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- Unclear: "NCBI places no restrictions on the use or distribution of the
+  GenBank data. However, *some submitters may claim patent, copyright, or other
+  intellectual property rights* in all or a portion of the data they have
+  submitted. NCBI is not in a position to assess the validity of such claims,
+  and therefore cannot provide comment or unrestricted permission concerning
+  the use, copying, or distribution of the information contained in GenBank."
+
 * Recommendation for real-life science
 
-** Who has the intellectual property rights
+** Recommendations for research
+
+*** Who has the intellectual property rights?                     :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
 
 - In general, the author of the work
 - But can be transferred to Uni (e.g. collaborative project with external
-  funding)
-- Can be transferred to customer (e.g. commissioned work)
-- In doubt, check!
+  funding) or to customer (e.g. commissioned work)
+- When in doubt, check!
 
-** A few example
+*** In Finland                                                      :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
 
-- Python
-- R and R-packages
-- Data in Dryads
-- Papers
+- [[https://www.jyu.fi/yliopistopalvelut/research-and-innovation/legal-services/intellectual-property-rights][JyU: about intellectual property rights]]
+- [[http://www.aka.fi/en/funding/how-to-apply/application-guidelines/ipr-issues/][Academy of Finland: handbook of IPR]]
+- Most empirical datasets are not protected by copyright (not "creations")
+- A curated dataset might still be protected by copyright
 
+** Different licenses for different objects
+
+*** Data                                                          :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- Make it open and easy to reuse: *CC0*
+- Using CC-BY makes it less convenient to use
+- Large, expensive datasets: when to release?
+- Caution if it contains human data (e.g. medical data)
+
+*** Code                                                          :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- *Avoid* Creative Commons
+- Good permissive license: *MIT license*
+- If you want copyleft: *GPL* (but do you want it?)
+- Try to use GPL-compatible licenses
+
+** Different licenses for different objects
+
+*** Papers                                                        :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- You retain the copyright of your manuscript
+- Publisher has the copyright to the typesetted form of it
+- CC-BY license
+- Also for blog posts, ...
+
+*** Other content: pictures, videos, ...                          :B_block:
+:PROPERTIES:
+:BEAMER_env: block
+:END:
+- CC-BY can be a good option
+- CC-BY-NC is you are worried people might use them commercially
+
+** Resources
+
+Here be a list of useful links!
 
 * Notes :noexport:
 
@@ -272,12 +418,6 @@ JyU:
 - Change in license for code contributed to larger projects? E.g. Biopython,
   and how they could or could not change their license without asking to every
   contributor about it.
-
-- things produced by science that have copyrights:
-  - scientific writing (papers, reports)
-  - scientific data
-  - software
-  - others (photos, videos, ...)
 
 - copyright: me or my employer/university?
 
