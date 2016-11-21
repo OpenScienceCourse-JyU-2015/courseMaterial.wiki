@@ -22,6 +22,7 @@ Matti Rajahonka **(YAB305)**
 ### 11.00-12.00: Finding, using and citing Open Data
 
 Eric Le Tortorec **(YAB305)**
+[Presentation](workshop_presentations/finding_using_citing_open_data.md)
 
 ## Afternoon sessions
 
