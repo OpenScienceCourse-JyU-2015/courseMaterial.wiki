@@ -374,6 +374,7 @@ file:images/Matlab_Logo.png
 - Good permissive license: *MIT license*
 - If you want copyleft: *GPL* (but do you want it?)
 - Try to use GPL-compatible licenses
+- Remember to put a LICENSE file
 
 ** Different licenses for different objects
 
