@@ -27,7 +27,7 @@ Eric Le Tortorec **(YAB305)** [[Presentation|finding_using_citing_open_data]]
 
 ### 13.15-14.15: Data storage and IT services for research at JyU
 
-Miika Nurminen and Jarkko Laitinen **(YAB305)** [Presentation](http://users.jyu.fi/~minurmin/opetus/2016/opensci/#/) (or see [[local link|Data_storage_and_IT_services_for_research_at_JYU.html]])
+Miika Nurminen and Jarkko Laitinen **(YAB305)** [Presentation](http://users.jyu.fi/~minurmin/opetus/2016/opensci/#/)
 
 ### 14.15-15.30: Data management plan: how and where and why
 
