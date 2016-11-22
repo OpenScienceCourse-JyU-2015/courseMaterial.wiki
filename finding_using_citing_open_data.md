@@ -22,7 +22,7 @@ The FAIR principles ([The FAIR Guiding Principles for scientific data management
 
 * There is a dizzying amount of open data available on the internet - so much so that finding it can sometimes be challenging
 
-* For example, have a look at the list of recommended data repositories from the journal Nature: http://www.nature.com/sdata/policies/repositories. 
+* For example, have a look at the list of recommended data repositories from the journal Nature: http://www.nature.com/sdata/policies/repositories
 	* On 19th of November 2016 there were almosta 90 different data repositories listed on the website!
 
 
@@ -39,28 +39,31 @@ The FAIR principles ([The FAIR Guiding Principles for scientific data management
 		* [Dryad](http://datadryad.org): "The Dryad Digital Repository is a curated resource that makes the data underlying scientific publications discoverable, freely reusable, and citable. Dryad provides a general-purpose home for a wide diversity of datatypes"
 		* [FigShare](http://figshare.com): "figshare is a repository where users can make all of their research outputs available in a citable, shareable and discoverable manner"
 		* [Zenodo](http://zenodo.org): "A repository service that enables researchers, scientists, projects, and institutions to share and showcase multidisciplinary research results (data and publications) that are not part of existing institutional or subject-based repositories"
+		* These are in addition to the sequence data sources like [GenBank](http://www.ncbi.nlm.nih.gov/genbank/)
 
 	* As previously stated, there are a dizzying array of available data sources. To help this, there are a number of directories of research data repositories that aim to help people identify and locate online data repositories:
 		* [re3data.org](http://www.re3data.org): "re3data is a global registry of research data repositories from different academic disciplines for researchers, funding bodies, publishers, and scholarly institutions"
 		* [Open Access Directory](http://oad.simmons.edu/oadwiki/Data_repositories): "A list of repositories and databases for open data"
 		* [Force 11 Catalog](http://www.force11.org/catalog): "A dynamic inventory of web-based scholarly resources, a collection of alternative publication systems, databases, organizations and groups, software, services, standards, formats, and training tools"
 
-	* An example:
-		* Morosinotto C, Villers A, Varjonen R, Korpimäki E (2016) Food supplementation and predation risk in harsh climate: interactive effects on abundance and body condition of tit species. Oikos (http://datadryad.org/resource/doi:10.5061/dryad.q0qq3)
-		* 
-
-* Cool, so there's a lot of scientific article- related data available, but what about if you want some more general data? For example, maps, weather data and species distribution data? There are a number of national and EU- level repositories:
+* Cool, so there's a lot of scientific article- related data available, but what about if you want some more general data? For example, maps, weather data and species distribution data? There are a number of international, EU- level and national repositories:
 	* [Datahub](https://datahub.io)
 	* [The European Union Open Data Portal](https://data.europa.eu/euodp/en/data)
 	* [The European Data Portal](https://www.europeandataportal.eu/)
 	* [U.S. Government Open Data Portal](https://www.data.gov/)
 	* [UK Government Open Data Portal](https://data.gov.uk/)
+	* Climate data:
+		* [WordClim](http://www.worldclim.org/)
+		* [NOAA Climate Data Online](https://www.ncdc.noaa.gov/cdo-web/)
+	* Satellite data:
+		* [Earth Explorer](http://earthexplorer.usgs.gov/)
+		* [EU Satellite Data Download](http://www.copernicus.eu/main/data-access)
 	* For Finnish datasets a good place to start is https://www.avoindata.fi
 		* [Paituli](http://avaa.tdata.fi/web/paituli) (**Note!** this links to the open version, by logging in through HAKA you can access more datasets, see here: https://avaa.tdata.fi/web/paituli/metadata)
 		* [Paikkatietoikkuna](http://www.paikkatietoikkuna.fi/web/en)
 		* [Luomus](https://koivu.luomus.fi/english/about/opendata/index.htm)
-		* [LUKE forest inventory data](http://kartta.luke.fi/index-en.html)
-		* [Finnish Meteorological institute](https://en.ilmatieteenlaitos.fi/open-data)
+		* [LUKE Forest Inventory Data](http://kartta.luke.fi/index-en.html)
+		* [Finnish Meteorological Institute](https://en.ilmatieteenlaitos.fi/open-data)
 
 * **A technical note:**
 	* Sometimes when accessing open data you might come across data that is only really accessible through web APIs (Application Programming Interfaces)
@@ -119,12 +122,14 @@ An open map of predicted biodiversity values in central Finland was created base
 http://fi.okfn.org/projects/biodiversity-map/
 
 
-Let's have a look at the data: http://doi.org/10.5281/zenodo.163765
-* Licensed under a CC 0 license. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission
+Let's have a look at the citation: 
+* The name etc. of the publication
+* The name of the data archive
+* A link to the data (http://doi.org/10.5281/zenodo.163765)
+* Licensed under a CC 0 license (copy, modify, distribute even for commercial purposes, no permission needed)
 * DOI identified has been provided: 10.5281/zenodo.163765 For example in Zotero you can import this as a citation
-* Metadata is available in the Readme file. However, what is the metadata standard that has been used?
+* Metadata is available in the Readme file
 * Links to the data and part of the code available. However, not all the code is available there, part of it is on a github page: https://github.com/Koalha/bdm_hackathon
-
 
 ### Another example
 
@@ -132,18 +137,17 @@ Esther Duflo; Rohini Pande, 2006, "Dams, Poverty, Public Goods and Malaria Incid
 
 Let's have a look at the citation:
 * The name etc. of the publication
-* The data archive name
+* The name of the data archive
 * The version of the data
 * A link to the data (http://hdl.handle.net/1902.1/IOJHHXOOLZ)
-* A Universal Numerical Fingerprint (UNF) (UNF:5:obNHHq1gtV400a4T+Xrp9g==)
+* Licensed under a CC 0 license (copy, modify, distribute even for commercial purposes, no permission needed)
+* No DOI, but a different permanent ID is provided (Universal Numerical Fingerprint (UNF))
+	* UNF:5:obNHHq1gtV400a4T+Xrp9g==
 	* This is a code that uniquely identifies and verifies the data (created through a cryptographic algorithm)
 	* Data changes will change the UNF
-	* Location or data format changes will not change the UNF
+	* Location or data format changes will NOT change the UNF
 	* Compare this with a cryptographic hash that will change if the data format changes
-	
-* Licensed under a CC 0 license. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission
-* No DOI, but a different permanent ID is provided
-* Good metadata
+* Good metadata available
 * No code available
 	
 ---
