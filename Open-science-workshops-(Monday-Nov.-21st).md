@@ -35,7 +35,7 @@ Ari Häyrinen **(YAA204)**
 
 ### 15.30-16.30: Licenses
 
-Matthieu Bruneaux **(YAB305)**
+Matthieu Bruneaux **(YAB305)** [Presentation](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/licenses.pdf)
 
 # Workshop details
 
