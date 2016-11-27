@@ -13,29 +13,29 @@ laptop), to ensure that everyone can access DMPtuuli during this session.
 
 ### 9.00-10.00: Open Access Publishing: Self-archiving & Open Access journals
 
-Irene Ylönen **(YAB305)**
+Irene Ylönen **(YAB305)** [Presentation pdf](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/open_access_publising_irene-ylonen.pdf)
 
 ### 10.00-11.00: Orcid
 
-Matti Rajahonka **(YAB305)** [Presentation: [pdf](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/orcid_matti/ORCID_matti-rajahonka.pdf), [pptx](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/orcid_matti/ORCID_matti-rajahonka.pptx)]
+Matti Rajahonka **(YAB305)** [Presentation pdf](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/orcid_matti/ORCID_matti-rajahonka.pdf), [pptx](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/orcid_matti/ORCID_matti-rajahonka.pptx)]
 
 ### 11.00-12.00: Finding, using and citing Open Data
 
-Eric Le Tortorec **(YAB305)** [Presentation: [[online version|finding_using_citing_open_data]]]
+Eric Le Tortorec **(YAB305)** [[Presentation|finding_using_citing_open_data]]]
 
 ## Afternoon sessions
 
 ### 13.15-14.15: Data storage and IT services for research at JyU
 
-Miika Nurminen and Jarkko Laitinen **(YAB305)** Presentation: [online version](http://users.jyu.fi/~minurmin/opetus/2016/opensci/#/)
+Miika Nurminen and Jarkko Laitinen **(YAB305)** [Presentation](http://users.jyu.fi/~minurmin/opetus/2016/opensci/#/), or [stand-alone html](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/Data_storage_and_IT_services_for_research_at_JYU.html)
 
 ### 14.15-15.30: Data management plan: how and where and why
 
-Ari Häyrinen **(YAA204)** Presentation: [pdf](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/data_management_plan-3_ari-hayrinen.pdf)
+Ari Häyrinen **(YAA204)** [Presentation pdf](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/data_management_plan-3_ari-hayrinen.pdf)
 
 ### 15.30-16.30: Licenses
 
-Matthieu Bruneaux **(YAB305)** Presentation: [pdf](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/licenses.pdf)
+Matthieu Bruneaux **(YAB305)** [Presentation pdf](https://raw.githubusercontent.com/wiki/OpenScienceCourse-JyU-2015/courseMaterial/workshops/licenses.pdf)
 
 # Workshop details
 
